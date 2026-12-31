@@ -26,7 +26,7 @@ footer{background:#0b2a5b;color:#dbeafe;padding:24px 16px}footer a{color:#fff;ma
 .bottomnav{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #e2e8f0;display:flex;z-index:40}
 .bottomnav a{flex:1;text-align:center;padding:9px 2px;font-size:12px;font-weight:700;color:#334155}
 .footgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;max-width:1000px;margin:auto}
-.footgrid a{display:block;margin:6px 0}.crumb{font-size:14px;color:#64748b}
+.footgrid a{display:block;margin:6px 0}.crumb{font-size:14px;color:#64748b}.hindi{font-size:13px;color:#64748b;margin-top:4px}.hero .hindi{color:#dbeafe}footer .hindi{color:#bfdbfe}
 @media(min-width:700px){.bottomnav{display:none}}
 .sticky{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #e2e8f0;padding:10px;display:flex;gap:10px;justify-content:center}
 .sticky a{flex:1;max-width:300px;text-align:center}@media(min-width:700px){.iconbtn{background:none;border:0;color:#fff;font-size:26px;cursor:pointer;padding:4px 8px}
@@ -36,7 +36,7 @@ footer{background:#0b2a5b;color:#dbeafe;padding:24px 16px}footer a{color:#fff;ma
 .bottomnav{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #e2e8f0;display:flex;z-index:40}
 .bottomnav a{flex:1;text-align:center;padding:9px 2px;font-size:12px;font-weight:700;color:#334155}
 .footgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;max-width:1000px;margin:auto}
-.footgrid a{display:block;margin:6px 0}.crumb{font-size:14px;color:#64748b}
+.footgrid a{display:block;margin:6px 0}.crumb{font-size:14px;color:#64748b}.hindi{font-size:13px;color:#64748b;margin-top:4px}.hero .hindi{color:#dbeafe}footer .hindi{color:#bfdbfe}
 @media(min-width:700px){.bottomnav{display:none}}
 .sticky{display:none}main{padding-bottom:40px}}"""
 def page(title,desc,body,path,schema=""):
@@ -47,17 +47,17 @@ def page(title,desc,body,path,schema=""):
 <header><div class="wrap"><button class="iconbtn" aria-label="Menu" onclick="toggleMenu()">☰</button><a class="logo" href="/"><img src="/logo.svg" alt="HireVaala logo">Hire<span>Vaala</span></a><nav><a href="/">Home</a><a href="/private-jobs/">Private</a><a href="/govt-jobs/">Govt</a><a href="/fresher-jobs/">Freshers</a><a href="/state-jobs/">State Jobs</a><a href="/hyderabad-jobs/">Hyderabad</a><a href="/about/">About</a></nav></div></header>
 <div class="overlay" id="ov" onclick="toggleMenu()"></div>
 <aside class="drawer" id="drawer"><button class="iconbtn" style="color:#14213d;float:right" onclick="toggleMenu()">✕</button><a class="logo" style="color:#0b2a5b" href="/"><img src="/logo.svg" alt="HireVaala logo">Hire<span>Vaala</span></a>
-<h3>Jobs</h3><a href="/">🏠 Home</a><a href="/private-jobs/">Private Jobs</a><a href="/govt-jobs/">Govt / Sarkari Jobs</a><a href="/fresher-jobs/">Fresher Jobs</a><a href="/hyderabad-jobs/">Hyderabad Jobs</a><a href="/walkin-jobs/">Walkin Jobs</a><a href="/work-from-home-jobs/">Work From Home</a>
-<h3>State Jobs</h3><a href="/state-jobs/">Sab State Jobs</a><a href="/telangana-govt-jobs/">Telangana</a><a href="/andhra-pradesh-govt-jobs/">Andhra Pradesh</a><a href="/up-govt-jobs/">Uttar Pradesh</a><a href="/bihar-govt-jobs/">Bihar</a><a href="/mp-govt-jobs/">Madhya Pradesh</a><a href="/rajasthan-govt-jobs/">Rajasthan</a>
+<h3>Jobs</h3><a href="/">🏠 Home</a><a href="/private-jobs/">Private Jobs</a><a href="/govt-jobs/">Government Jobs</a><a href="/fresher-jobs/">Fresher Jobs</a><a href="/hyderabad-jobs/">Hyderabad Jobs</a><a href="/walkin-jobs/">Walkin Jobs</a><a href="/work-from-home-jobs/">Work From Home</a>
+<h3>State Jobs</h3><a href="/state-jobs/">All State Jobs</a><a href="/telangana-govt-jobs/">Telangana</a><a href="/andhra-pradesh-govt-jobs/">Andhra Pradesh</a><a href="/up-govt-jobs/">Uttar Pradesh</a><a href="/bihar-govt-jobs/">Bihar</a><a href="/mp-govt-jobs/">Madhya Pradesh</a><a href="/rajasthan-govt-jobs/">Rajasthan</a>
 <h3>Private Sections</h3><a href="/it-jobs/">IT Jobs</a><a href="/bank-jobs/">Bank Jobs</a><a href="/company-jobs/">Company-wise Jobs</a><a href="/2024-batch-jobs/">2024 Batch</a><a href="/2025-batch-jobs/">2025 Batch</a>
 <h3>Qualification</h3><a href="/10th-pass-jobs/">10th Pass</a><a href="/12th-pass-jobs/">12th Pass</a><a href="/iti-jobs/">ITI</a><a href="/diploma-jobs/">Diploma</a><a href="/graduate-jobs/">Graduate</a><a href="/btech-jobs/">B.Tech</a><a href="/2026-batch-jobs/">2026 Batch</a>
 <h3>Exam</h3><a href="/admit-card/">Admit Card</a><a href="/results/">Results</a><a href="/answer-key/">Answer Key</a><a href="/syllabus/">Syllabus</a>
 <h3>Company</h3><a href="/about/">About Us</a><a href="/contact/">Contact</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms/">Terms</a><a href="/disclaimer/">Disclaimer</a></aside>
 <script>function toggleMenu(){{document.getElementById('drawer').classList.toggle('open');document.getElementById('ov').classList.toggle('open')}}</script>
 <main>{body}</main>
-<footer><div class="footgrid"><div><b>HireVaala.in</b><p>Private + Sarkari jobs, sirf official link ke saath. Hum job ke badle paise nahi lete.</p></div>
+<footer><div class="footgrid"><div><b>HireVaala.in</b><p>Private and government jobs with official apply links only. We never charge money for a job.<br><span class="hindi">Hindi me: Yahan sirf official link milenge, job ke badle paise kabhi mat do.</span></p></div>
 <div><b>Jobs</b><a href="/">Home</a><a href="/private-jobs/">Private</a><a href="/govt-jobs/">Govt</a><a href="/fresher-jobs/">Freshers</a><a href="/walkin-jobs/">Walkin</a></div>
-<div><b>State Jobs</b><a href="/state-jobs/">Sab State</a><a href="/telangana-govt-jobs/">Telangana</a><a href="/up-govt-jobs/">UP</a><a href="/bihar-govt-jobs/">Bihar</a><a href="/rajasthan-govt-jobs/">Rajasthan</a></div>
+<div><b>State Jobs</b><a href="/state-jobs/">All States</a><a href="/telangana-govt-jobs/">Telangana</a><a href="/up-govt-jobs/">UP</a><a href="/bihar-govt-jobs/">Bihar</a><a href="/rajasthan-govt-jobs/">Rajasthan</a></div>
 <div><b>Qualification</b><a href="/10th-pass-jobs/">10th Pass</a><a href="/12th-pass-jobs/">12th Pass</a><a href="/graduate-jobs/">Graduate</a><a href="/btech-jobs/">B.Tech</a></div>
 <div><b>Exam</b><a href="/admit-card/">Admit Card</a><a href="/results/">Results</a><a href="/answer-key/">Answer Key</a><a href="/syllabus/">Syllabus</a></div>
 <div><b>Company</b><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy-policy/">Privacy</a><a href="/terms/">Terms</a><a href="/disclaimer/">Disclaimer</a></div></div>
@@ -66,63 +66,63 @@ def page(title,desc,body,path,schema=""):
 </body></html>"""
 def card(j):
     return f"""<article class="card" data-search="{html.escape((j['company']+' '+j['role']+' '+j['location']+' '+j['qualification']).lower())}">
-<span class="badge {'govt' if j['type']=='govt' else ''}">{'Sarkari' if j['type']=='govt' else 'Private'}</span>
+<span class="badge {'govt' if j['type']=='govt' else ''}">{'Government' if j['type']=='govt' else 'Private'}</span>
 <h3><a href="/jobs/{j['slug']}/">{html.escape(j['company'])} — {html.escape(j['role'])}</a></h3>
-<div class="meta">📍 {html.escape(j['location'])} · 🎓 {html.escape(j['qualification'])}<br>💼 {html.escape(j['experience'])} · Batch: {html.escape(j['batch'])}{(' · ⏰ Last date: '+html.escape(j['last_date'])) if j['last_date'] else ' · ⏰ Latest openings official site par check karein'}</div>
-<a class="btn alt" href="/jobs/{j['slug']}/">Details dekho</a><a class="btn" href="{j['apply']}" rel="nofollow noopener" target="_blank">Official Apply →</a></article>"""
+<div class="meta">📍 {html.escape(j['location'])} · 🎓 {html.escape(j['qualification'])}<br>💼 {html.escape(j['experience'])} · Batch: {html.escape(j['batch'])}{(' · ⏰ Last date: '+html.escape(j['last_date'])) if j['last_date'] else ' · ⏰ Check latest openings on the official site'}</div>
+<a class="btn alt" href="/jobs/{j['slug']}/">View Details</a></article>"""
 def write(path,content):
     p=os.path.join(OUT,path.strip("/"),"index.html") if path!="/" else os.path.join(OUT,"index.html")
     os.makedirs(os.path.dirname(p),exist_ok=True);open(p,"w").write(content);return path
 urls=[]
 priv=[j for j in jobs if j['type']=='private'];govt=[j for j in jobs if j['type']=='govt']
-home=f"""<section class="hero"><h1>Aaj ke naye jobs — Private + Sarkari</h1><p>Freshers, Hyderabad walkin aur all-India govt jobs. Har job sirf official link ke saath.</p>
+home=f"""<section class="hero"><h1>Latest Jobs Today — Private + Government</h1><p>Fresher jobs, Hyderabad walk-ins and all-India government jobs, with official apply links only.</p><p class="hindi">Hindi me: Roz ke naye private aur sarkari jobs yahan milenge, apply sirf official link se karein.</p>
 <input class="search" id="q" placeholder="Search: company / role / city" oninput="filterJobs()"></section>
 <div class="chips"><a class="chip" href="/fresher-jobs/">Freshers</a><a class="chip" href="/govt-jobs/">Govt Jobs</a><a class="chip" href="/hyderabad-jobs/">Hyderabad</a><a class="chip" href="/10th-pass-jobs/">10th Pass</a><a class="chip" href="/12th-pass-jobs/">12th Pass</a><a class="chip" href="/work-from-home-jobs/">Work From Home</a></div>
-<p><b>{len(jobs)} verified official sources</b> · Roz naye jobs add honge</p>
+<p><b>{len(jobs)} verified official sources</b> · New jobs are added daily</p>
 <h2>Latest Private Jobs</h2>{''.join(card(j) for j in priv)}
 <h2>Latest Govt Jobs</h2>{''.join(card(j) for j in govt)}
-<section class="sec"><div class="sec-head"><h2>🏛️ State Govt Jobs</h2><a href="/state-jobs/">Sab state dekho →</a></div><div class="grid">
+<section class="sec"><div class="sec-head"><h2>🏛️ State Govt Jobs</h2><a href="/state-jobs/">View all states →</a></div><div class="grid">
 <a class="tile" href="/telangana-govt-jobs/">Telangana</a><a class="tile" href="/andhra-pradesh-govt-jobs/">Andhra Pradesh</a><a class="tile" href="/up-govt-jobs/">Uttar Pradesh</a><a class="tile" href="/bihar-govt-jobs/">Bihar</a><a class="tile" href="/mp-govt-jobs/">Madhya Pradesh</a><a class="tile" href="/rajasthan-govt-jobs/">Rajasthan</a></div></section>
-<section class="sec"><div class="sec-head"><h2>💼 Private Job Sections</h2><a href="/private-jobs/">Sab private →</a></div><div class="grid">
+<section class="sec"><div class="sec-head"><h2>💼 Private Job Sections</h2><a href="/private-jobs/">View all private jobs →</a></div><div class="grid">
 <a class="tile" href="/it-jobs/">IT Jobs</a><a class="tile" href="/bank-jobs/">Bank Jobs</a><a class="tile" href="/company-jobs/">Company-wise</a><a class="tile" href="/walkin-jobs/">Walkin</a><a class="tile" href="/work-from-home-jobs/">Work From Home</a><a class="tile" href="/2026-batch-jobs/">2026 Batch</a></div></section>
-<h2>Qualification se job dhundo</h2><div class="grid">
+<h2>Find Jobs by Qualification</h2><p class="hindi">Hindi me: Apni padhai ke hisaab se job chunein.</p><div class="grid">
 <a class="tile" href="/10th-pass-jobs/">10th Pass</a><a class="tile" href="/12th-pass-jobs/">12th Pass</a><a class="tile" href="/iti-jobs/">ITI</a><a class="tile" href="/diploma-jobs/">Diploma</a><a class="tile" href="/graduate-jobs/">Graduate</a><a class="tile" href="/btech-jobs/">B.Tech</a></div>
 <h2>Admit Card · Result · Answer Key</h2><div class="grid"><a class="tile" href="/admit-card/">Admit Card</a><a class="tile" href="/results/">Results</a><a class="tile" href="/answer-key/">Answer Key</a><a class="tile" href="/syllabus/">Syllabus</a></div>
-<div class="wa" style="margin-top:20px"><h2>📲 WhatsApp par roz job alert pao</h2><p>Channel link jald aa raha hai.</p></div>
+<div class="wa" style="margin-top:20px"><h2>📲 Get Daily Job Alerts on WhatsApp</h2><p>Channel link coming soon.</p><p class="hindi">Hindi me: Roz job alert ke liye WhatsApp channel jald aayega.</p></div>
 <script>function filterJobs(){{let q=document.getElementById('q').value.toLowerCase();document.querySelectorAll('.card').forEach(c=>c.style.display=c.dataset.search.includes(q)?'':'none')}}</script>"""
-urls.append(write("/",page("HireVaala — Private + Govt Jobs India | Fresher, Sarkari Naukri Daily Update","Private fresher jobs, Hyderabad jobs aur sarkari naukri — sirf official apply link ke saath. Roz naye jobs.",home,"/")))
+urls.append(write("/",page("HireVaala — Private + Government Jobs India | Fresher Jobs Daily Update","Private fresher jobs, Hyderabad jobs and government jobs with official apply links only. New jobs added daily.",home,"/")))
 hubs={"private-jobs":("Private Jobs India 2027 — Fresher & Experienced | Apply Online",priv),
-"govt-jobs":("Govt Jobs 2027 — Sarkari Naukri Online Form | Apply Online",govt),
+"govt-jobs":("Govt Jobs 2027 — Government Jobs Online Form | Apply Online",govt),
 "fresher-jobs":("Fresher Jobs 2027 — 2024/2025/2026 Batch | Apply Online",[j for j in jobs if 'fresher' in j['tags']]),
 "hyderabad-jobs":("Jobs in Hyderabad 2027 — Fresher & Walkin | Apply Online",[j for j in jobs if 'hyderabad' in j['tags']]),
 "walkin-jobs":("Walkin Jobs Today — Hyderabad & India",[j for j in jobs if 'hyderabad' in j['tags']]),
 "work-from-home-jobs":("Work From Home Jobs India 2027 | Apply Online",[j for j in jobs if 'work-from-home' in j['tags']]),
-"10th-pass-jobs":("10th Pass Govt Jobs 2027 — Sarkari Naukri | Apply Online",[j for j in jobs if '10th-pass' in j['tags']]),
+"10th-pass-jobs":("10th Pass Govt Jobs 2027 — Government Jobs | Apply Online",[j for j in jobs if '10th-pass' in j['tags']]),
 "12th-pass-jobs":("12th Pass Jobs 2027 — Govt & Private | Apply Online",[j for j in jobs if '12th-pass' in j['tags']]),
 "iti-jobs":("ITI Jobs 2027 — Govt & Private | Apply Online",[j for j in jobs if 'iti' in j['tags']]),
 "diploma-jobs":("Diploma Jobs 2027 — Govt & Private | Apply Online",[j for j in jobs if 'diploma' in j['tags']]),
 "graduate-jobs":("Graduate Jobs 2027 — Govt & Private | Apply Online",[j for j in jobs if 'graduate' in j['tags']]),
 "btech-jobs":("B.Tech Jobs 2027 — Fresher Jobs | Apply Online",[j for j in jobs if 'btech' in j['tags']]),
 "2026-batch-jobs":("2026 Batch Jobs — Off Campus Drives | Apply Online",[j for j in jobs if '2026-batch' in j['tags']]),
-"state-jobs":("State Govt Jobs 2027 — Telangana, UP, Bihar, MP, Rajasthan Sarkari Naukri",[j for j in jobs if 'state' in j['tags']]),
-"telangana-govt-jobs":("Telangana Govt Jobs 2027 — TSPSC Sarkari Naukri | Apply Online",[j for j in jobs if 'telangana' in j['tags']]),
-"andhra-pradesh-govt-jobs":("Andhra Pradesh Govt Jobs 2027 — APPSC Sarkari Naukri | Apply Online",[j for j in jobs if 'andhra-pradesh' in j['tags']]),
-"up-govt-jobs":("UP Govt Jobs 2027 — UPPSC / UPSSSC Sarkari Naukri | Apply Online",[j for j in jobs if 'up' in j['tags']]),
-"bihar-govt-jobs":("Bihar Govt Jobs 2027 — BPSC Sarkari Naukri | Apply Online",[j for j in jobs if 'bihar' in j['tags']]),
-"mp-govt-jobs":("MP Govt Jobs 2027 — MPPSC Sarkari Naukri | Apply Online",[j for j in jobs if 'mp' in j['tags']]),
-"rajasthan-govt-jobs":("Rajasthan Govt Jobs 2027 — RPSC Sarkari Naukri | Apply Online",[j for j in jobs if 'rajasthan' in j['tags']]),
+"state-jobs":("State Govt Jobs 2027 — Telangana, UP, Bihar, MP, Rajasthan Government Jobs",[j for j in jobs if 'state' in j['tags']]),
+"telangana-govt-jobs":("Telangana Govt Jobs 2027 — TSPSC Government Jobs | Apply Online",[j for j in jobs if 'telangana' in j['tags']]),
+"andhra-pradesh-govt-jobs":("Andhra Pradesh Govt Jobs 2027 — APPSC Government Jobs | Apply Online",[j for j in jobs if 'andhra-pradesh' in j['tags']]),
+"up-govt-jobs":("UP Govt Jobs 2027 — UPPSC / UPSSSC Government Jobs | Apply Online",[j for j in jobs if 'up' in j['tags']]),
+"bihar-govt-jobs":("Bihar Govt Jobs 2027 — BPSC Government Jobs | Apply Online",[j for j in jobs if 'bihar' in j['tags']]),
+"mp-govt-jobs":("MP Govt Jobs 2027 — MPPSC Government Jobs | Apply Online",[j for j in jobs if 'mp' in j['tags']]),
+"rajasthan-govt-jobs":("Rajasthan Govt Jobs 2027 — RPSC Government Jobs | Apply Online",[j for j in jobs if 'rajasthan' in j['tags']]),
 "it-jobs":("IT Jobs India 2027 — Fresher Software Jobs | Apply Online",[j for j in jobs if 'it' in j['tags']]),
-"bank-jobs":("Bank Jobs 2027 — IBPS, SBI Sarkari Bank Naukri | Apply Online",[j for j in jobs if 'bank' in j['tags']]),
+"bank-jobs":("Bank Jobs 2027 — IBPS, SBI Government Bank Jobs | Apply Online",[j for j in jobs if 'bank' in j['tags']]),
 "company-jobs":("Company-wise Jobs — Infosys, TCS, Amazon | Apply Online",priv),
 "2024-batch-jobs":("2024 Batch Jobs — Off Campus Drives | Apply Online",[j for j in jobs if '2024-batch' in j['tags']]),
 "2025-batch-jobs":("2025 Batch Jobs — Off Campus Drives | Apply Online",[j for j in jobs if '2025-batch' in j['tags']]),
 "admit-card":("Admit Card 2027 — Govt Exam Admit Card Download",govt),
-"results":("Govt Exam Results 2027 — Sarkari Result",govt),
+"results":("Govt Exam Results 2027 — Government Exam Result",govt),
 "answer-key":("Answer Key 2027 — Govt Exam Answer Key",govt),
 "syllabus":("Govt Exam Syllabus 2027",govt)}
 for slug,(title,js) in hubs.items():
-    body=f"<p class=crumb><a href=\"/\">Home</a> &gt; {html.escape(title.split(chr(124))[0])}</p><h1>{html.escape(title.split('|')[0])}</h1><p>{len(js)} verified official sources. Har job ka apply link official site par jata hai.</p>"+("".join(card(j) for j in js) or "<p>Jald naye jobs add honge.</p>")
-    urls.append(write(f"/{slug}/",page(title,title+" — HireVaala par sirf official link ke saath.",body,f"/{slug}/")))
+    body=f"<p class=crumb><a href=\"/\">Home</a> &gt; {html.escape(title.split(chr(124))[0])}</p><h1>{html.escape(title.split('|')[0])}</h1><p>{len(js)} verified official sources. Every apply link goes to the official website.</p><p class=hindi>Hindi me: Har job ka apply link official website par hi jayega.</p>"+("".join(card(j) for j in js) or "<p>New jobs will be added soon.</p>")
+    urls.append(write(f"/{slug}/",page(title,title+" — Official apply links only on HireVaala.",body,f"/{slug}/")))
 for j in jobs:
     title=f"{j['company']} {j['role']} | Apply Online — HireVaala"
     schema_obj={"@context":"https://schema.org","@type":"JobPosting","title":f"{j['company']} — {j['role']}",
@@ -140,22 +140,21 @@ for j in jobs:
 <table><tr><th>Company / Organisation</th><td>{html.escape(j['company'])}</td></tr><tr><th>Role</th><td>{html.escape(j['role'])}</td></tr>
 <tr><th>Location</th><td>{html.escape(j['location'])}</td></tr><tr><th>Qualification</th><td>{html.escape(j['qualification'])}</td></tr>
 <tr><th>Batch</th><td>{html.escape(j['batch'])}</td></tr><tr><th>Experience</th><td>{html.escape(j['experience'])}</td></tr>
-<tr><th>Last Date</th><td>{html.escape(j['last_date']) if j['last_date'] else 'Official site par latest listing check karein'}</td></tr></table>
-<p><a class="btn" href="{j['apply']}" rel="nofollow noopener" target="_blank">Official Site Par Apply Karo →</a></p>
-<h2>Kaun apply kar sakta hai</h2><ul>{elig}{notfor}</ul>
-<h2>Kaise apply karein</h2><ol><li>Upar wale official button par click karein.</li><li>Apni qualification/batch se match karti listing kholein.</li><li>Eligibility aur last date dhyaan se padhein.</li><li>Official site par hi form bharein aur receipt save karein.</li></ol>
-<h2>Documents ready rakhein</h2><p>Resume, photo, signature, marksheets aur ID proof — exam form ke liye photo resize <a href="https://www.likepdf.in/">likepdf.in</a> par free hai.</p>
-<div class="warn">⚠️ <b>Fake warning:</b> Koi job ke badle paise mange to mat do. HireVaala kabhi paise nahi leta. Apply sirf official link se karein.</div>
+<tr><th>Last Date</th><td>{html.escape(j['last_date']) if j['last_date'] else 'Check the latest listing on the official site'}</td></tr></table>
+<h2>Who Can Apply</h2><p class="hindi">Hindi me: Neeche di gayi shartein match karti hain to hi apply karein.</p><ul>{elig}{notfor}</ul>
+<h2>How to Apply</h2><ol><li>Read the full details on this page, then use the official apply button at the bottom.</li><li>Open the listing that matches your qualification and batch.</li><li>Read the eligibility and last date carefully.</li><li>Fill the form only on the official website and save the receipt.</li></ol><p class="hindi">Hindi me: Neeche wale official button se jaakar hi form bharein aur receipt save kar lein.</p>
+<h2>Keep These Documents Ready</h2><p>Resume, photo, signature, marksheets and ID proof. You can resize your photo for exam forms for free on <a href="https://www.likepdf.in/">likepdf.in</a>.</p><p class="hindi">Hindi me: Form bharne se pehle photo, signature aur documents ready rakhein.</p>
+<div class="warn">⚠️ <b>Fake job warning:</b> Never pay money to get a job. HireVaala never charges any fee. Apply only through the official link.<br><span class="hindi">Hindi me: Koi paise mange to samjho fake hai.</span></div>
 <h2>FAQ</h2>{faq}<h2>Related Jobs</h2>{rel}
-<div class="sticky"><a class="btn alt" href="/">Sab Jobs</a><a class="btn" href="{j['apply']}" target="_blank" rel="nofollow noopener">Apply Karo →</a></div>"""
-    urls.append(write(f"/jobs/{j['slug']}/",page(title,f"{j['company']} {j['role']} — {j['qualification']}, {j['location']}. Official apply link HireVaala par.",body,f"/jobs/{j['slug']}/",schema)))
-trust={"about":("About HireVaala","HireVaala.in private fresher jobs aur sarkari naukri ki jaankari sirf official source se deta hai. Hum koi job guarantee nahi dete aur paise nahi lete."),
-"contact":("Contact HireVaala","Galat jaankari mile to humein batayein. Email jald update hoga."),
-"privacy-policy":("Privacy Policy","Hum aapka personal data bechte nahi hain. Site par ads ke liye cookies use ho sakti hain."),
-"terms":("Terms of Use","HireVaala sirf jaankari deta hai. Apply official site par hota hai. Galat jaankari par hum sudhaar karenge, lekin final jaankari official notification hi hai."),
-"disclaimer":("Disclaimer","HireVaala kisi sarkari vibhag ya company se juda nahi hai. Apply karne se pehle official notification zaroor padhein. Hum job ke badle paise nahi lete.")}
+<h2>Apply for This Job</h2><p>Read all the details above carefully. If you are eligible, apply only on the official website using the button below.</p><p class="hindi">Hindi me: Upar ki saari jaankari padhne ke baad hi neeche wale button se official site par apply karein.</p><p><a class="btn" href="{j['apply']}" rel="nofollow noopener" target="_blank">Official Apply →</a></p>"""
+    urls.append(write(f"/jobs/{j['slug']}/",page(title,f"{j['company']} {j['role']} — {j['qualification']}, {j['location']}. Official apply link on HireVaala.",body,f"/jobs/{j['slug']}/",schema)))
+trust={"about":("About HireVaala","HireVaala.in shares private fresher jobs and government job information from official sources only. We do not guarantee any job and we never charge money."),
+"contact":("Contact HireVaala","If you find any wrong information, please tell us. Our contact email will be updated soon."),
+"privacy-policy":("Privacy Policy","We do not sell your personal data. Cookies may be used on this site for ads."),
+"terms":("Terms of Use","HireVaala provides information only. Applications are submitted on the official website. We correct wrong information when we find it, but the official notification is always the final source."),
+"disclaimer":("Disclaimer","HireVaala is not connected with any government department or company. Always read the official notification before applying. We never charge money for a job.")}
 for slug,(t,txt) in trust.items():
-    extra="<h2>Hum kya karte hain</h2><p>Roz private fresher, Hyderabad walkin aur sarkari jobs official source se check karke asaan bhasha me dete hain.</p><h2>Hum kya nahi karte</h2><p>Job guarantee nahi, paise nahi lete, fake vacancy nahi dalte.</p>" if slug=="about" else ""
+    extra="<h2>What We Do</h2><p>Every day we check private fresher jobs, Hyderabad walk-ins and government jobs from official sources and explain them in simple English.</p><p class=hindi>Hindi me: Hum roz official source se job check karke asaan bhasha me samjhate hain.</p><h2>What We Do Not Do</h2><p>No job guarantee, no fees, and no fake vacancies.</p>" if slug=="about" else ""
     urls.append(write(f"/{slug}/",page(t+" | HireVaala",txt,f"<p class=crumb><a href=\"/\">Home</a> &gt; {t}</p><h1>{t}</h1><p>{txt}</p>{extra}",f"/{slug}/")))
 logo_svg='''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b2a5b"/><stop offset="1" stop-color="#0b5cad"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#g)"/><path d="M18 14v36M46 14v36M18 32h28" stroke="#fff" stroke-width="7" stroke-linecap="round"/><path d="M32 32l7 7 13-15" fill="none" stroke="#ffb703" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>'''
 open(os.path.join(OUT,"logo.svg"),"w").write(logo_svg)
