@@ -19,17 +19,47 @@ main{max-width:1000px;margin:auto;padding:18px 14px 90px}.hero{background:linear
 table{width:100%;border-collapse:collapse;background:#fff}td,th{border:1px solid #e2e8f0;padding:10px;text-align:left}
 .warn{background:#fff7ed;border:1px solid #fdba74;border-radius:14px;padding:14px}.wa{background:#128c4a;color:#fff;border-radius:16px;padding:18px;text-align:center}
 footer{background:#0b2a5b;color:#dbeafe;padding:24px 16px}footer a{color:#fff;margin-right:14px}
+.iconbtn{background:none;border:0;color:#fff;font-size:26px;cursor:pointer;padding:4px 8px}
+.drawer{position:fixed;top:0;left:-300px;width:280px;height:100%;background:#fff;z-index:50;transition:left .25s;overflow:auto;padding:18px;box-shadow:2px 0 20px rgba(0,0,0,.2)}
+.drawer.open{left:0}.drawer a{display:block;padding:11px 6px;color:#14213d;font-weight:600;border-bottom:1px solid #eef2f7}
+.drawer h3{margin:18px 0 4px;color:#0b5cad}.overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:49}.overlay.open{display:block}
+.bottomnav{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #e2e8f0;display:flex;z-index:40}
+.bottomnav a{flex:1;text-align:center;padding:9px 2px;font-size:12px;font-weight:700;color:#334155}
+.footgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;max-width:1000px;margin:auto}
+.footgrid a{display:block;margin:6px 0}.crumb{font-size:14px;color:#64748b}
+@media(min-width:700px){.bottomnav{display:none}}
 .sticky{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #e2e8f0;padding:10px;display:flex;gap:10px;justify-content:center}
-.sticky a{flex:1;max-width:300px;text-align:center}@media(min-width:700px){.sticky{display:none}main{padding-bottom:40px}}"""
+.sticky a{flex:1;max-width:300px;text-align:center}@media(min-width:700px){.iconbtn{background:none;border:0;color:#fff;font-size:26px;cursor:pointer;padding:4px 8px}
+.drawer{position:fixed;top:0;left:-300px;width:280px;height:100%;background:#fff;z-index:50;transition:left .25s;overflow:auto;padding:18px;box-shadow:2px 0 20px rgba(0,0,0,.2)}
+.drawer.open{left:0}.drawer a{display:block;padding:11px 6px;color:#14213d;font-weight:600;border-bottom:1px solid #eef2f7}
+.drawer h3{margin:18px 0 4px;color:#0b5cad}.overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:49}.overlay.open{display:block}
+.bottomnav{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #e2e8f0;display:flex;z-index:40}
+.bottomnav a{flex:1;text-align:center;padding:9px 2px;font-size:12px;font-weight:700;color:#334155}
+.footgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;max-width:1000px;margin:auto}
+.footgrid a{display:block;margin:6px 0}.crumb{font-size:14px;color:#64748b}
+@media(min-width:700px){.bottomnav{display:none}}
+.sticky{display:none}main{padding-bottom:40px}}"""
 def page(title,desc,body,path,schema=""):
     return f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{html.escape(title)}</title><meta name="description" content="{html.escape(desc)}"><link rel="canonical" href="{BASE}{path}">
 <meta property="og:title" content="{html.escape(title)}"><meta property="og:description" content="{html.escape(desc)}"><meta property="og:type" content="website">
 <style>{CSS}</style>{schema}</head><body>
-<header><div class="wrap"><a class="logo" href="/">Hire<span>Vaala</span></a><nav><a href="/private-jobs/">Private</a><a href="/govt-jobs/">Govt</a><a href="/fresher-jobs/">Freshers</a><a href="/hyderabad-jobs/">Hyderabad</a></nav></div></header>
+<header><div class="wrap"><button class="iconbtn" aria-label="Menu" onclick="toggleMenu()">☰</button><a class="logo" href="/">🏠 Hire<span>Vaala</span></a><nav><a href="/">Home</a><a href="/private-jobs/">Private</a><a href="/govt-jobs/">Govt</a><a href="/fresher-jobs/">Freshers</a><a href="/hyderabad-jobs/">Hyderabad</a><a href="/about/">About</a></nav></div></header>
+<div class="overlay" id="ov" onclick="toggleMenu()"></div>
+<aside class="drawer" id="drawer"><button class="iconbtn" style="color:#14213d;float:right" onclick="toggleMenu()">✕</button><a class="logo" style="color:#0b2a5b" href="/">Hire<span>Vaala</span></a>
+<h3>Jobs</h3><a href="/">🏠 Home</a><a href="/private-jobs/">Private Jobs</a><a href="/govt-jobs/">Govt / Sarkari Jobs</a><a href="/fresher-jobs/">Fresher Jobs</a><a href="/hyderabad-jobs/">Hyderabad Jobs</a><a href="/walkin-jobs/">Walkin Jobs</a><a href="/work-from-home-jobs/">Work From Home</a>
+<h3>Qualification</h3><a href="/10th-pass-jobs/">10th Pass</a><a href="/12th-pass-jobs/">12th Pass</a><a href="/iti-jobs/">ITI</a><a href="/diploma-jobs/">Diploma</a><a href="/graduate-jobs/">Graduate</a><a href="/btech-jobs/">B.Tech</a><a href="/2026-batch-jobs/">2026 Batch</a>
+<h3>Exam</h3><a href="/admit-card/">Admit Card</a><a href="/results/">Results</a><a href="/answer-key/">Answer Key</a><a href="/syllabus/">Syllabus</a>
+<h3>Company</h3><a href="/about/">About Us</a><a href="/contact/">Contact</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms/">Terms</a><a href="/disclaimer/">Disclaimer</a></aside>
+<script>function toggleMenu(){{document.getElementById('drawer').classList.toggle('open');document.getElementById('ov').classList.toggle('open')}}</script>
 <main>{body}</main>
-<footer><p><b>HireVaala.in</b> — Private + Sarkari jobs, sirf official link ke saath. Hum job ke badle paise nahi lete.</p>
-<p><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy-policy/">Privacy</a><a href="/disclaimer/">Disclaimer</a></p></footer>
+<footer><div class="footgrid"><div><b>HireVaala.in</b><p>Private + Sarkari jobs, sirf official link ke saath. Hum job ke badle paise nahi lete.</p></div>
+<div><b>Jobs</b><a href="/">Home</a><a href="/private-jobs/">Private</a><a href="/govt-jobs/">Govt</a><a href="/fresher-jobs/">Freshers</a><a href="/walkin-jobs/">Walkin</a></div>
+<div><b>Qualification</b><a href="/10th-pass-jobs/">10th Pass</a><a href="/12th-pass-jobs/">12th Pass</a><a href="/graduate-jobs/">Graduate</a><a href="/btech-jobs/">B.Tech</a></div>
+<div><b>Exam</b><a href="/admit-card/">Admit Card</a><a href="/results/">Results</a><a href="/answer-key/">Answer Key</a><a href="/syllabus/">Syllabus</a></div>
+<div><b>Company</b><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy-policy/">Privacy</a><a href="/terms/">Terms</a><a href="/disclaimer/">Disclaimer</a></div></div>
+<p style="text-align:center">© HireVaala.in</p></footer>
+<nav class="bottomnav"><a href="/">🏠<br>Home</a><a href="/private-jobs/">💼<br>Private</a><a href="/govt-jobs/">🏛️<br>Govt</a><a href="/fresher-jobs/">🎓<br>Fresher</a><a href="/about/">ℹ️<br>About</a></nav>
 </body></html>"""
 def card(j):
     return f"""<article class="card" data-search="{html.escape((j['company']+' '+j['role']+' '+j['location']+' '+j['qualification']).lower())}">
@@ -72,7 +102,7 @@ hubs={"private-jobs":("Private Jobs India 2027 — Fresher & Experienced | Apply
 "answer-key":("Answer Key 2027 — Govt Exam Answer Key",govt),
 "syllabus":("Govt Exam Syllabus 2027",govt)}
 for slug,(title,js) in hubs.items():
-    body=f"<h1>{html.escape(title.split('|')[0])}</h1><p>{len(js)} verified official sources. Har job ka apply link official site par jata hai.</p>"+("".join(card(j) for j in js) or "<p>Jald naye jobs add honge.</p>")
+    body=f"<p class=crumb><a href=\"/\">Home</a> &gt; {html.escape(title.split(chr(124))[0])}</p><h1>{html.escape(title.split('|')[0])}</h1><p>{len(js)} verified official sources. Har job ka apply link official site par jata hai.</p>"+("".join(card(j) for j in js) or "<p>Jald naye jobs add honge.</p>")
     urls.append(write(f"/{slug}/",page(title,title+" — HireVaala par sirf official link ke saath.",body,f"/{slug}/")))
 for j in jobs:
     title=f"{j['company']} {j['role']} | Apply Online — HireVaala"
@@ -103,9 +133,11 @@ for j in jobs:
 trust={"about":("About HireVaala","HireVaala.in private fresher jobs aur sarkari naukri ki jaankari sirf official source se deta hai. Hum koi job guarantee nahi dete aur paise nahi lete."),
 "contact":("Contact HireVaala","Galat jaankari mile to humein batayein. Email jald update hoga."),
 "privacy-policy":("Privacy Policy","Hum aapka personal data bechte nahi hain. Site par ads ke liye cookies use ho sakti hain."),
+"terms":("Terms of Use","HireVaala sirf jaankari deta hai. Apply official site par hota hai. Galat jaankari par hum sudhaar karenge, lekin final jaankari official notification hi hai."),
 "disclaimer":("Disclaimer","HireVaala kisi sarkari vibhag ya company se juda nahi hai. Apply karne se pehle official notification zaroor padhein. Hum job ke badle paise nahi lete.")}
 for slug,(t,txt) in trust.items():
-    urls.append(write(f"/{slug}/",page(t+" | HireVaala",txt,f"<h1>{t}</h1><p>{txt}</p>",f"/{slug}/")))
+    extra="<h2>Hum kya karte hain</h2><p>Roz private fresher, Hyderabad walkin aur sarkari jobs official source se check karke asaan bhasha me dete hain.</p><h2>Hum kya nahi karte</h2><p>Job guarantee nahi, paise nahi lete, fake vacancy nahi dalte.</p>" if slug=="about" else ""
+    urls.append(write(f"/{slug}/",page(t+" | HireVaala",txt,f"<p class=crumb><a href=\"/\">Home</a> &gt; {t}</p><h1>{t}</h1><p>{txt}</p>{extra}",f"/{slug}/")))
 today=datetime.date.today().isoformat()
 sm='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"\n".join(f"<url><loc>{BASE}{u}</loc><lastmod>{today}</lastmod></url>" for u in urls)+"\n</urlset>"
 open(os.path.join(OUT,"sitemap.xml"),"w").write(sm)

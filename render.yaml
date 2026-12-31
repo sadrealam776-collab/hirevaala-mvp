@@ -5,6 +5,7 @@ services:
     buildCommand: python3 build.py
     staticPublishPath: ./site
     routes:
-      - type: rewrite
+      - type: redirect
         source: /*
         destination: /index.html
+        status: 404
