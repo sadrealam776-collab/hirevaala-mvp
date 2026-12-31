@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: hirevaala
+    runtime: static
+    buildCommand: python3 build.py
+    staticPublishPath: ./site
+    routes:
+      - type: redirect
+        source: /*
+        destination: /index.html
+        status: 404
