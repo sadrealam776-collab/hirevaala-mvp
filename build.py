@@ -6,7 +6,7 @@ jobs=json.load(open(os.path.join(ROOT,"data/jobs.json")))
 CSS="""*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f4f7fb;color:#14213d;line-height:1.55}
 a{color:#0b5cad;text-decoration:none}header{background:#0b2a5b;color:#fff;padding:14px 16px;position:sticky;top:0;z-index:9}
 header .wrap{max-width:1000px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
-.logo{font-size:24px;font-weight:800;color:#fff}.logo span{color:#ffb703}nav a{color:#dbeafe;margin-left:14px;font-weight:600}
+.logo{font-size:24px;font-weight:800;color:#fff;display:inline-flex;align-items:center;gap:9px}.logo span{color:#ffb703}.logo img{width:38px;height:38px;border-radius:10px}.sec{margin:28px 0}.sec-head{display:flex;justify-content:space-between;align-items:center}.sec-head a{font-weight:800}nav a{color:#dbeafe;margin-left:14px;font-weight:600}
 main{max-width:1000px;margin:auto;padding:18px 14px 90px}.hero{background:linear-gradient(135deg,#0b2a5b,#0b5cad);color:#fff;border-radius:18px;padding:26px 20px}
 .hero h1{margin:0 0 8px;font-size:30px;line-height:1.2}.search{width:100%;padding:14px;border:0;border-radius:12px;font-size:16px;margin-top:14px}
 .chips{margin:14px 0}.chip{display:inline-block;background:#fff;border:1px solid #cbd5e1;border-radius:999px;padding:7px 13px;margin:3px;font-weight:600}
@@ -42,12 +42,14 @@ footer{background:#0b2a5b;color:#dbeafe;padding:24px 16px}footer a{color:#fff;ma
 def page(title,desc,body,path,schema=""):
     return f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{html.escape(title)}</title><meta name="description" content="{html.escape(desc)}"><link rel="canonical" href="{BASE}{path}">
-<meta property="og:title" content="{html.escape(title)}"><meta property="og:description" content="{html.escape(desc)}"><meta property="og:type" content="website">
+<meta property="og:title" content="{html.escape(title)}"><meta property="og:description" content="{html.escape(desc)}"><meta property="og:type" content="website"><link rel="icon" href="/logo.svg" type="image/svg+xml">
 <style>{CSS}</style>{schema}</head><body>
-<header><div class="wrap"><button class="iconbtn" aria-label="Menu" onclick="toggleMenu()">☰</button><a class="logo" href="/">🏠 Hire<span>Vaala</span></a><nav><a href="/">Home</a><a href="/private-jobs/">Private</a><a href="/govt-jobs/">Govt</a><a href="/fresher-jobs/">Freshers</a><a href="/hyderabad-jobs/">Hyderabad</a><a href="/about/">About</a></nav></div></header>
+<header><div class="wrap"><button class="iconbtn" aria-label="Menu" onclick="toggleMenu()">☰</button><a class="logo" href="/"><img src="/logo.svg" alt="HireVaala logo">Hire<span>Vaala</span></a><nav><a href="/">Home</a><a href="/private-jobs/">Private</a><a href="/govt-jobs/">Govt</a><a href="/fresher-jobs/">Freshers</a><a href="/state-jobs/">State Jobs</a><a href="/hyderabad-jobs/">Hyderabad</a><a href="/about/">About</a></nav></div></header>
 <div class="overlay" id="ov" onclick="toggleMenu()"></div>
-<aside class="drawer" id="drawer"><button class="iconbtn" style="color:#14213d;float:right" onclick="toggleMenu()">✕</button><a class="logo" style="color:#0b2a5b" href="/">Hire<span>Vaala</span></a>
+<aside class="drawer" id="drawer"><button class="iconbtn" style="color:#14213d;float:right" onclick="toggleMenu()">✕</button><a class="logo" style="color:#0b2a5b" href="/"><img src="/logo.svg" alt="HireVaala logo">Hire<span>Vaala</span></a>
 <h3>Jobs</h3><a href="/">🏠 Home</a><a href="/private-jobs/">Private Jobs</a><a href="/govt-jobs/">Govt / Sarkari Jobs</a><a href="/fresher-jobs/">Fresher Jobs</a><a href="/hyderabad-jobs/">Hyderabad Jobs</a><a href="/walkin-jobs/">Walkin Jobs</a><a href="/work-from-home-jobs/">Work From Home</a>
+<h3>State Jobs</h3><a href="/state-jobs/">Sab State Jobs</a><a href="/telangana-govt-jobs/">Telangana</a><a href="/andhra-pradesh-govt-jobs/">Andhra Pradesh</a><a href="/up-govt-jobs/">Uttar Pradesh</a><a href="/bihar-govt-jobs/">Bihar</a><a href="/mp-govt-jobs/">Madhya Pradesh</a><a href="/rajasthan-govt-jobs/">Rajasthan</a>
+<h3>Private Sections</h3><a href="/it-jobs/">IT Jobs</a><a href="/bank-jobs/">Bank Jobs</a><a href="/company-jobs/">Company-wise Jobs</a><a href="/2024-batch-jobs/">2024 Batch</a><a href="/2025-batch-jobs/">2025 Batch</a>
 <h3>Qualification</h3><a href="/10th-pass-jobs/">10th Pass</a><a href="/12th-pass-jobs/">12th Pass</a><a href="/iti-jobs/">ITI</a><a href="/diploma-jobs/">Diploma</a><a href="/graduate-jobs/">Graduate</a><a href="/btech-jobs/">B.Tech</a><a href="/2026-batch-jobs/">2026 Batch</a>
 <h3>Exam</h3><a href="/admit-card/">Admit Card</a><a href="/results/">Results</a><a href="/answer-key/">Answer Key</a><a href="/syllabus/">Syllabus</a>
 <h3>Company</h3><a href="/about/">About Us</a><a href="/contact/">Contact</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms/">Terms</a><a href="/disclaimer/">Disclaimer</a></aside>
@@ -55,6 +57,7 @@ def page(title,desc,body,path,schema=""):
 <main>{body}</main>
 <footer><div class="footgrid"><div><b>HireVaala.in</b><p>Private + Sarkari jobs, sirf official link ke saath. Hum job ke badle paise nahi lete.</p></div>
 <div><b>Jobs</b><a href="/">Home</a><a href="/private-jobs/">Private</a><a href="/govt-jobs/">Govt</a><a href="/fresher-jobs/">Freshers</a><a href="/walkin-jobs/">Walkin</a></div>
+<div><b>State Jobs</b><a href="/state-jobs/">Sab State</a><a href="/telangana-govt-jobs/">Telangana</a><a href="/up-govt-jobs/">UP</a><a href="/bihar-govt-jobs/">Bihar</a><a href="/rajasthan-govt-jobs/">Rajasthan</a></div>
 <div><b>Qualification</b><a href="/10th-pass-jobs/">10th Pass</a><a href="/12th-pass-jobs/">12th Pass</a><a href="/graduate-jobs/">Graduate</a><a href="/btech-jobs/">B.Tech</a></div>
 <div><b>Exam</b><a href="/admit-card/">Admit Card</a><a href="/results/">Results</a><a href="/answer-key/">Answer Key</a><a href="/syllabus/">Syllabus</a></div>
 <div><b>Company</b><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy-policy/">Privacy</a><a href="/terms/">Terms</a><a href="/disclaimer/">Disclaimer</a></div></div>
@@ -78,6 +81,10 @@ home=f"""<section class="hero"><h1>Aaj ke naye jobs — Private + Sarkari</h1><p
 <p><b>{len(jobs)} verified official sources</b> · Roz naye jobs add honge</p>
 <h2>Latest Private Jobs</h2>{''.join(card(j) for j in priv)}
 <h2>Latest Govt Jobs</h2>{''.join(card(j) for j in govt)}
+<section class="sec"><div class="sec-head"><h2>🏛️ State Govt Jobs</h2><a href="/state-jobs/">Sab state dekho →</a></div><div class="grid">
+<a class="tile" href="/telangana-govt-jobs/">Telangana</a><a class="tile" href="/andhra-pradesh-govt-jobs/">Andhra Pradesh</a><a class="tile" href="/up-govt-jobs/">Uttar Pradesh</a><a class="tile" href="/bihar-govt-jobs/">Bihar</a><a class="tile" href="/mp-govt-jobs/">Madhya Pradesh</a><a class="tile" href="/rajasthan-govt-jobs/">Rajasthan</a></div></section>
+<section class="sec"><div class="sec-head"><h2>💼 Private Job Sections</h2><a href="/private-jobs/">Sab private →</a></div><div class="grid">
+<a class="tile" href="/it-jobs/">IT Jobs</a><a class="tile" href="/bank-jobs/">Bank Jobs</a><a class="tile" href="/company-jobs/">Company-wise</a><a class="tile" href="/walkin-jobs/">Walkin</a><a class="tile" href="/work-from-home-jobs/">Work From Home</a><a class="tile" href="/2026-batch-jobs/">2026 Batch</a></div></section>
 <h2>Qualification se job dhundo</h2><div class="grid">
 <a class="tile" href="/10th-pass-jobs/">10th Pass</a><a class="tile" href="/12th-pass-jobs/">12th Pass</a><a class="tile" href="/iti-jobs/">ITI</a><a class="tile" href="/diploma-jobs/">Diploma</a><a class="tile" href="/graduate-jobs/">Graduate</a><a class="tile" href="/btech-jobs/">B.Tech</a></div>
 <h2>Admit Card · Result · Answer Key</h2><div class="grid"><a class="tile" href="/admit-card/">Admit Card</a><a class="tile" href="/results/">Results</a><a class="tile" href="/answer-key/">Answer Key</a><a class="tile" href="/syllabus/">Syllabus</a></div>
@@ -97,6 +104,18 @@ hubs={"private-jobs":("Private Jobs India 2027 — Fresher & Experienced | Apply
 "graduate-jobs":("Graduate Jobs 2027 — Govt & Private | Apply Online",[j for j in jobs if 'graduate' in j['tags']]),
 "btech-jobs":("B.Tech Jobs 2027 — Fresher Jobs | Apply Online",[j for j in jobs if 'btech' in j['tags']]),
 "2026-batch-jobs":("2026 Batch Jobs — Off Campus Drives | Apply Online",[j for j in jobs if '2026-batch' in j['tags']]),
+"state-jobs":("State Govt Jobs 2027 — Telangana, UP, Bihar, MP, Rajasthan Sarkari Naukri",[j for j in jobs if 'state' in j['tags']]),
+"telangana-govt-jobs":("Telangana Govt Jobs 2027 — TSPSC Sarkari Naukri | Apply Online",[j for j in jobs if 'telangana' in j['tags']]),
+"andhra-pradesh-govt-jobs":("Andhra Pradesh Govt Jobs 2027 — APPSC Sarkari Naukri | Apply Online",[j for j in jobs if 'andhra-pradesh' in j['tags']]),
+"up-govt-jobs":("UP Govt Jobs 2027 — UPPSC / UPSSSC Sarkari Naukri | Apply Online",[j for j in jobs if 'up' in j['tags']]),
+"bihar-govt-jobs":("Bihar Govt Jobs 2027 — BPSC Sarkari Naukri | Apply Online",[j for j in jobs if 'bihar' in j['tags']]),
+"mp-govt-jobs":("MP Govt Jobs 2027 — MPPSC Sarkari Naukri | Apply Online",[j for j in jobs if 'mp' in j['tags']]),
+"rajasthan-govt-jobs":("Rajasthan Govt Jobs 2027 — RPSC Sarkari Naukri | Apply Online",[j for j in jobs if 'rajasthan' in j['tags']]),
+"it-jobs":("IT Jobs India 2027 — Fresher Software Jobs | Apply Online",[j for j in jobs if 'it' in j['tags']]),
+"bank-jobs":("Bank Jobs 2027 — IBPS, SBI Sarkari Bank Naukri | Apply Online",[j for j in jobs if 'bank' in j['tags']]),
+"company-jobs":("Company-wise Jobs — Infosys, TCS, Amazon | Apply Online",priv),
+"2024-batch-jobs":("2024 Batch Jobs — Off Campus Drives | Apply Online",[j for j in jobs if '2024-batch' in j['tags']]),
+"2025-batch-jobs":("2025 Batch Jobs — Off Campus Drives | Apply Online",[j for j in jobs if '2025-batch' in j['tags']]),
 "admit-card":("Admit Card 2027 — Govt Exam Admit Card Download",govt),
 "results":("Govt Exam Results 2027 — Sarkari Result",govt),
 "answer-key":("Answer Key 2027 — Govt Exam Answer Key",govt),
@@ -138,6 +157,8 @@ trust={"about":("About HireVaala","HireVaala.in private fresher jobs aur sarkari
 for slug,(t,txt) in trust.items():
     extra="<h2>Hum kya karte hain</h2><p>Roz private fresher, Hyderabad walkin aur sarkari jobs official source se check karke asaan bhasha me dete hain.</p><h2>Hum kya nahi karte</h2><p>Job guarantee nahi, paise nahi lete, fake vacancy nahi dalte.</p>" if slug=="about" else ""
     urls.append(write(f"/{slug}/",page(t+" | HireVaala",txt,f"<p class=crumb><a href=\"/\">Home</a> &gt; {t}</p><h1>{t}</h1><p>{txt}</p>{extra}",f"/{slug}/")))
+logo_svg='''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b2a5b"/><stop offset="1" stop-color="#0b5cad"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#g)"/><path d="M18 14v36M46 14v36M18 32h28" stroke="#fff" stroke-width="7" stroke-linecap="round"/><path d="M32 32l7 7 13-15" fill="none" stroke="#ffb703" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>'''
+open(os.path.join(OUT,"logo.svg"),"w").write(logo_svg)
 today=datetime.date.today().isoformat()
 sm='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"\n".join(f"<url><loc>{BASE}{u}</loc><lastmod>{today}</lastmod></url>" for u in urls)+"\n</urlset>"
 open(os.path.join(OUT,"sitemap.xml"),"w").write(sm)
