@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hirevaala.in/sitemap.xml
