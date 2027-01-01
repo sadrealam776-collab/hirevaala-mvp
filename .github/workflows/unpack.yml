@@ -12,8 +12,8 @@ jobs:
         run: |
           set -e
           ZIP=""
-          for z in hirevaala-mvp-v11.zip hirevaala-mvp.zip; do if [ -f "$z" ]; then ZIP="$z"; fi; done
-          if [ -z "$ZIP" ]; then echo no-zip; exit 0; fi
+          for z in hirevaala-mvp-v12.zip; do if [ -f "$z" ]; then ZIP="$z"; fi; done
+          if [ -z "$ZIP" ]; then echo no-v12-zip; exit 0; fi
           echo "ZIP=$ZIP"
           unzip -l "$ZIP"
           rm -rf /tmp/site && mkdir -p /tmp/site
@@ -27,26 +27,30 @@ jobs:
           test -f "$src/render.yaml"
           find . -mindepth 1 -maxdepth 1 ! -name .git ! -name .github -exec rm -rf {} +
           cp -a "$src"/. .
-          rm -f hirevaala-mvp-v11.zip hirevaala-mvp.zip
+          rm -f hirevaala-mvp-v11.zip hirevaala-mvp-v12.zip hirevaala-mvp.zip
           rm -rf site __pycache__
           find . -path ./.git -prune -o -name __pycache__ -type d -print -exec rm -rf {} + 2>/dev/null || true
-          find . -path ./.git -prune -o \( -name .DS_Store -o -name '*.pyc' \) -print -delete
+          find . -name .DS_Store -o -name '*.pyc' | grep -v '^./.git/' | xargs -r rm -f || true
           ls -la
           python3 build.py
           echo "--- generated site ---"
-          find site -maxdepth 2 -type f | sort | head -n 100
-          grep -R -i -m 5 "walkin" site/index.html || true
+          find site -maxdepth 2 -type f | sort | head -n 120
+          grep -i -c "walkin" site/index.html || true
+          grep -i -c "whatsapp" site/index.html || true
+          grep -i -c "google-site-verification" site/index.html || true
+          ls -la site/hyderabad-walkin-jobs site/bangalore-walkin-jobs site/gurgaon-walkin-jobs
+          head -n 20 site/sitemap.xml
           rm -rf site __pycache__
           find . -path ./.git -prune -o -name __pycache__ -type d -print -exec rm -rf {} + 2>/dev/null || true
-          find . -path ./.git -prune -o \( -name .DS_Store -o -name '*.pyc' \) -print -delete
+          find . -name .DS_Store -o -name '*.pyc' | grep -v '^./.git/' | xargs -r rm -f || true
           git status --short
       - name: Commit unpacked site
         run: |
-          if [ ! -f build.py ]; then echo no-build; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
           git status --short
           if git diff --cached --quiet; then echo no-changes; exit 0; fi
-          git commit -m "HireVaala v11: 38 jobs, walkin sections, logos"
+          if [ ! -f hirevaala-mvp-v12.zip ] && git diff --cached --name-only | grep -q '^build.py$'; then echo v12-unpacked; else echo not-v12-unpack; git diff --cached --name-only; exit 0; fi
+          git commit -m "HireVaala v12: 38 jobs, walkin sections, logos, WhatsApp links"
           git push
