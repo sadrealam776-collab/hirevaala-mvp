@@ -1,5 +1,164 @@
 [
  {
+  "slug": "accenture-fresher-jobs-official-careers",
+  "company": "Accenture",
+  "role": "Fresher Jobs — Official Careers",
+  "location": "PAN India / Hyderabad",
+  "qualification": "Any Graduate / B.Tech",
+  "batch": "2024 / 2025 / 2026",
+  "experience": "0–2 years",
+  "type": "private",
+  "tags": [
+   "fresher",
+   "graduate",
+   "btech",
+   "it",
+   "hyderabad",
+   "2024-batch",
+   "2025-batch",
+   "2026-batch"
+  ],
+  "apply": "https://www.accenture.com/in-en/careers",
+  "source": "Accenture official careers portal",
+  "last_date": "",
+  "verified": "1 Jan 2027",
+  "eligibility": [
+   "Check the latest opening and its exact qualification on the official site",
+   "Apply only through the official link given on this page"
+  ],
+  "not_for": [
+   "Candidates who do not match the qualification or age condition in the official listing"
+  ],
+  "faq": [
+   [
+    "Do I have to pay to apply?",
+    "Applying through the official site is the only safe way. If any person asks for money for this job, treat it as fake."
+   ],
+   [
+    "What is the last date?",
+    "Every opening has its own last date. Please check the latest opening on the official site before applying."
+   ]
+  ]
+ },
+ {
+  "slug": "cognizant-genc-fresher-jobs-official-careers",
+  "company": "Cognizant",
+  "role": "GenC Fresher Jobs — Official Careers",
+  "location": "PAN India / Hyderabad",
+  "qualification": "Any Graduate / B.Tech",
+  "batch": "2024 / 2025 / 2026",
+  "experience": "Fresher",
+  "type": "private",
+  "tags": [
+   "fresher",
+   "graduate",
+   "btech",
+   "it",
+   "hyderabad",
+   "2024-batch",
+   "2025-batch",
+   "2026-batch"
+  ],
+  "apply": "https://careers.cognizant.com/india-en",
+  "source": "Cognizant official careers portal",
+  "last_date": "",
+  "verified": "1 Jan 2027",
+  "eligibility": [
+   "Check the latest opening and its exact qualification on the official site",
+   "Apply only through the official link given on this page"
+  ],
+  "not_for": [
+   "Candidates who do not match the qualification or age condition in the official listing"
+  ],
+  "faq": [
+   [
+    "Do I have to pay to apply?",
+    "Applying through the official site is the only safe way. If any person asks for money for this job, treat it as fake."
+   ],
+   [
+    "What is the last date?",
+    "Every opening has its own last date. Please check the latest opening on the official site before applying."
+   ]
+  ]
+ },
+ {
+  "slug": "capgemini-fresher-jobs-official-careers",
+  "company": "Capgemini",
+  "role": "Fresher Jobs — Official Careers",
+  "location": "PAN India",
+  "qualification": "B.Tech / BCA / B.Sc",
+  "batch": "2024 / 2025 / 2026",
+  "experience": "Fresher",
+  "type": "private",
+  "tags": [
+   "fresher",
+   "btech",
+   "graduate",
+   "it",
+   "2024-batch",
+   "2025-batch",
+   "2026-batch"
+  ],
+  "apply": "https://careers.capgemini.com/",
+  "source": "Capgemini official careers portal",
+  "last_date": "",
+  "verified": "1 Jan 2027",
+  "eligibility": [
+   "Check the latest opening and its exact qualification on the official site",
+   "Apply only through the official link given on this page"
+  ],
+  "not_for": [
+   "Candidates who do not match the qualification or age condition in the official listing"
+  ],
+  "faq": [
+   [
+    "Do I have to pay to apply?",
+    "Applying through the official site is the only safe way. If any person asks for money for this job, treat it as fake."
+   ],
+   [
+    "What is the last date?",
+    "Every opening has its own last date. Please check the latest opening on the official site before applying."
+   ]
+  ]
+ },
+ {
+  "slug": "microsoft-jobs-hyderabad-official-careers",
+  "company": "Microsoft",
+  "role": "Jobs in Hyderabad — Official Careers",
+  "location": "Hyderabad",
+  "qualification": "B.Tech / Graduate",
+  "batch": "All batches",
+  "experience": "As per role",
+  "type": "private",
+  "tags": [
+   "hyderabad",
+   "btech",
+   "graduate",
+   "it"
+  ],
+  "apply": "https://careers.microsoft.com/v2/global/en/locations/hyderabad.html",
+  "source": "Microsoft official careers portal",
+  "last_date": "",
+  "verified": "1 Jan 2027",
+  "eligibility": [
+   "Check the latest opening and its exact qualification on the official site",
+   "Apply only through the official link given on this page"
+  ],
+  "not_for": [
+   "Candidates who do not match the qualification or age condition in the official listing"
+  ],
+  "faq": [
+   [
+    "Do I have to pay to apply?",
+    "Applying through the official site is the only safe way. If any person asks for money for this job, treat it as fake."
+   ],
+   [
+    "What is the last date?",
+    "Every opening has its own last date. Please check the latest opening on the official site before applying."
+   ]
+  ]
+ },
+ {
   "apply": "https://career.infosys.com/",
   "batch": "2024 / 2025 / 2026",
   "company": "Infosys",
@@ -108,6 +267,221 @@
   ],
   "type": "private",
   "verified": "31 Dec 2026"
+ },
+ {
+  "slug": "sbi-bank-jobs-official-careers",
+  "company": "SBI",
+  "role": "Bank Jobs — Official Careers",
+  "location": "PAN India",
+  "qualification": "Graduate",
+  "batch": "All batches",
+  "experience": "As per notification",
+  "type": "govt",
+  "tags": [
+   "bank",
+   "graduate"
+  ],
+  "apply": "https://sbi.bank.in/web/careers/current-openings",
+  "source": "SBI official careers portal",
+  "last_date": "",
+  "verified": "1 Jan 2027",
+  "eligibility": [
+   "Check the latest opening and its exact qualification on the official site",
+   "Apply only through the official link given on this page"
+  ],
+  "not_for": [
+   "Candidates who do not match the qualification or age condition in the official listing"
+  ],
+  "faq": [
+   [
+    "Do I have to pay to apply?",
+    "Applying through the official site is the only safe way. If any person asks for money for this job, treat it as fake."
+   ],
+   [
+    "What is the last date?",
+    "Every opening has its own last date. Please check the latest opening on the official site before applying."
+   ]
+  ]
+ },
+ {
+  "slug": "rbi-bank-jobs-official-notifications",
+  "company": "RBI",
+  "role": "Bank Jobs — Official Notifications",
+  "location": "PAN India",
+  "qualification": "Graduate",
+  "batch": "All batches",
+  "experience": "As per notification",
+  "type": "govt",
+  "tags": [
+   "bank",
+   "graduate"
+  ],
+  "apply": "https://opportunities.rbi.org.in/",
+  "source": "RBI official opportunities portal",
+  "last_date": "",
+  "verified": "1 Jan 2027",
+  "eligibility": [
+   "Check the latest opening and its exact qualification on the official site",
+   "Apply only through the official link given on this page"
+  ],
+  "not_for": [
+   "Candidates who do not match the qualification or age condition in the official listing"
+  ],
+  "faq": [
+   [
+    "Do I have to pay to apply?",
+    "Applying through the official site is the only safe way. If any person asks for money for this job, treat it as fake."
+   ],
+   [
+    "What is the last date?",
+    "Every opening has its own last date. Please check the latest opening on the official site before applying."
+   ]
+  ]
+ },
+ {
+  "slug": "india-post-gds-jobs-official-portal",
+  "company": "India Post",
+  "role": "GDS Jobs — Official Portal",
+  "location": "PAN India",
+  "qualification": "10th Pass",
+  "batch": "All batches",
+  "experience": "Fresher",
+  "type": "govt",
+  "tags": [
+   "10th-pass",
+   "12th-pass"
+  ],
+  "apply": "https://indiapost.gov.in/gdsonlineengagement",
+  "source": "India Post official GDS portal",
+  "last_date": "",
+  "verified": "1 Jan 2027",
+  "eligibility": [
+   "Check the latest opening and its exact qualification on the official site",
+   "Apply only through the official link given on this page"
+  ],
+  "not_for": [
+   "Candidates who do not match the qualification or age condition in the official listing"
+  ],
+  "faq": [
+   [
+    "Do I have to pay to apply?",
+    "Applying through the official site is the only safe way. If any person asks for money for this job, treat it as fake."
+   ],
+   [
+    "What is the last date?",
+    "Every opening has its own last date. Please check the latest opening on the official site before applying."
+   ]
+  ]
+ },
+ {
+  "slug": "isro-govt-jobs-official-notifications",
+  "company": "ISRO",
+  "role": "Govt Jobs — Official Notifications",
+  "location": "PAN India",
+  "qualification": "ITI / Diploma / B.Tech / Graduate",
+  "batch": "All batches",
+  "experience": "As per notification",
+  "type": "govt",
+  "tags": [
+   "iti",
+   "diploma",
+   "btech",
+   "graduate"
+  ],
+  "apply": "https://www.isro.gov.in/CurrentOpportunities.html",
+  "source": "ISRO official careers page",
+  "last_date": "",
+  "verified": "1 Jan 2027",
+  "eligibility": [
+   "Check the latest opening and its exact qualification on the official site",
+   "Apply only through the official link given on this page"
+  ],
+  "not_for": [
+   "Candidates who do not match the qualification or age condition in the official listing"
+  ],
+  "faq": [
+   [
+    "Do I have to pay to apply?",
+    "Applying through the official site is the only safe way. If any person asks for money for this job, treat it as fake."
+   ],
+   [
+    "What is the last date?",
+    "Every opening has its own last date. Please check the latest opening on the official site before applying."
+   ]
+  ]
+ },
+ {
+  "slug": "lic-govt-jobs-official-careers",
+  "company": "LIC",
+  "role": "Govt Jobs — Official Careers",
+  "location": "PAN India",
+  "qualification": "Graduate / 12th Pass",
+  "batch": "All batches",
+  "experience": "As per notification",
+  "type": "govt",
+  "tags": [
+   "graduate",
+   "12th-pass",
+   "bank"
+  ],
+  "apply": "https://licindia.in/",
+  "source": "LIC official website",
+  "last_date": "",
+  "verified": "1 Jan 2027",
+  "eligibility": [
+   "Check the latest opening and its exact qualification on the official site",
+   "Apply only through the official link given on this page"
+  ],
+  "not_for": [
+   "Candidates who do not match the qualification or age condition in the official listing"
+  ],
+  "faq": [
+   [
+    "Do I have to pay to apply?",
+    "Applying through the official site is the only safe way. If any person asks for money for this job, treat it as fake."
+   ],
+   [
+    "What is the last date?",
+    "Every opening has its own last date. Please check the latest opening on the official site before applying."
+   ]
+  ]
+ },
+ {
+  "slug": "upsssc-up-govt-jobs-official-notifications",
+  "company": "UPSSSC Uttar Pradesh",
+  "role": "UP Govt Jobs — Official Notifications",
+  "location": "Uttar Pradesh",
+  "qualification": "12th Pass / Graduate",
+  "batch": "All batches",
+  "experience": "As per notification",
+  "type": "govt",
+  "tags": [
+   "state",
+   "up",
+   "12th-pass",
+   "graduate"
+  ],
+  "apply": "https://upsssc.gov.in/",
+  "source": "UPSSSC official website",
+  "last_date": "",
+  "verified": "1 Jan 2027",
+  "eligibility": [
+   "Check the latest opening and its exact qualification on the official site",
+   "Apply only through the official link given on this page"
+  ],
+  "not_for": [
+   "Candidates who do not match the qualification or age condition in the official listing"
+  ],
+  "faq": [
+   [
+    "Do I have to pay to apply?",
+    "Applying through the official site is the only safe way. If any person asks for money for this job, treat it as fake."
+   ],
+   [
+    "What is the last date?",
+    "Every opening has its own last date. Please check the latest opening on the official site before applying."
+   ]
+  ]
  },
  {
   "apply": "https://ssc.gov.in/",
