@@ -48,5 +48,5 @@ jobs:
           git status --short
           if git diff --cached --quiet; then echo no-changes; exit 0; fi
           if [ ! -f hirevaala-mvp-v14.zip ] && git diff --cached --name-only | grep -q '^build.py$'; then echo unpacked-ready; fi
-          git commit -m "HireVaala v14: direct apply form links"
+          git commit -m "HireVaala v14: Telegram channel links"
           git push origin HEAD:main
