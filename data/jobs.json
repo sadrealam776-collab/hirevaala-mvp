@@ -35,7 +35,8 @@
     "Do I pay anything?",
     "No. Hetero recruits through direct channels. If anyone asks for money, treat it as fake."
    ]
-  ]
+  ],
+  "apply_type": "walkin"
  },
  {
   "slug": "shodhana-laboratories-walkin-hyderabad-4-5-jan-2027",
@@ -53,7 +54,7 @@
    "graduate",
    "fresher"
   ],
-  "apply": "https://www.shodhana.com/",
+  "apply": "https://www.shodhana.com/careers",
   "source": "Walk-in listing checked 1 Jan 2027: 4–5 Jan 2027, 9:30 AM–1:00 PM, Plot 24-26, IDA Jeedimetla Phase-1, Hyderabad 500055",
   "last_date": "Walk-in: 4–5 Jan 2027, 9:30 AM–1:00 PM",
   "verified": "1 Jan 2027",
@@ -74,7 +75,8 @@
     "Can freshers attend?",
     "Yes, for Production (0–4 years). Other departments need experience as listed."
    ]
-  ]
+  ],
+  "apply_type": "walkin"
  },
  {
   "slug": "infosys-bpm-walkin-bangalore-4-jan-2027",
@@ -91,7 +93,7 @@
    "graduate",
    "fresher"
   ],
-  "apply": "https://career.infosys.com/",
+  "apply": "https://career.infosys.com/joblist",
   "source": "Walk-in listing checked 1 Jan 2027: 4 Jan 2027, 10:00–11:30 AM, Infosys Limited, Gate 1, Electronic City Phase-2, Bangalore 560100",
   "last_date": "Walk-in: 4 Jan 2027, 10:00–11:30 AM",
   "verified": "1 Jan 2027",
@@ -112,7 +114,8 @@
     "Can experienced candidates attend?",
     "No, this drive is for freshers only, as per the listing."
    ]
-  ]
+  ],
+  "apply_type": "walkin"
  },
  {
   "slug": "genius-hrtech-trainee-walkin-gurgaon-jan-2027",
@@ -151,7 +154,8 @@
     "Is this a permanent job?",
     "It is a NAPS trainee position. Read the listing carefully and confirm terms with HR before joining."
    ]
-  ]
+  ],
+  "apply_type": "direct"
  },
  {
   "slug": "rrb-group-d-cen-10-2026-level-1-jobs",
@@ -188,7 +192,8 @@
     "Is the vacancy number final?",
     "No. Around 35,600 is tentative. The detailed notification is final."
    ]
-  ]
+  ],
+  "apply_type": "direct"
  },
  {
   "slug": "western-railway-apprentice-6473-slots-2026-27",
@@ -225,7 +230,8 @@
     "Is this a permanent job?",
     "No. It is Act Apprentice training for 2026-27. Slots are provisional and may change."
    ]
-  ]
+  ],
+  "apply_type": "portal"
  },
  {
   "slug": "eastern-railway-apprentice-3304-slots-2026-27",
@@ -262,7 +268,8 @@
     "Are slots final?",
     "3,304 slots are provisional and may change."
    ]
-  ]
+  ],
+  "apply_type": "portal"
  },
  {
   "slug": "nabard-grade-a-assistant-manager-158-posts-2026",
@@ -278,7 +285,7 @@
    "bank",
    "fresher"
   ],
-  "apply": "https://www.nabard.org/",
+  "apply": "https://www.nabard.org/career",
   "source": "NABARD advertisement 06/Grade A/2026-27 dated 23 Dec 2026",
   "last_date": "11 Jan 2027",
   "verified": "1 Jan 2027",
@@ -299,7 +306,8 @@
     "Where do I apply?",
     "Only online at nabard.org, through the Career Notices section."
    ]
-  ]
+  ],
+  "apply_type": "portal"
  },
  {
   "slug": "upsrtc-bus-conductor-4087-posts-2026",
@@ -337,7 +345,8 @@
     "Where do I apply?",
     "Only through the official Sugam Yatra recruitment portal and upsrtc.up.gov.in."
    ]
-  ]
+  ],
+  "apply_type": "direct"
  },
  {
   "slug": "uiic-assistant-400-posts-2026",
@@ -353,7 +362,7 @@
    "bank",
    "fresher"
   ],
-  "apply": "https://uiic.co.in/",
+  "apply": "https://uiic.co.in/recruitment",
   "source": "UIIC notification HO:HRM:REC:ASST:1:2026 dated 24 Dec 2026",
   "last_date": "14 Jan 2027",
   "verified": "1 Jan 2027",
@@ -374,7 +383,8 @@
     "Can I apply for two states?",
     "No, only one state/UT. Choose carefully."
    ]
-  ]
+  ],
+  "apply_type": "portal"
  },
  {
   "slug": "oicl-administrative-officer-596-posts-2026",
@@ -390,7 +400,7 @@
    "bank",
    "fresher"
   ],
-  "apply": "https://orientalinsurance.org.in/",
+  "apply": "https://ibpsreg.ibps.in/oiclaoapr26/",
   "source": "OICL advertisement OICL/RECRT/DR-AO 2026 dated 29 Dec 2026",
   "last_date": "12 Jan 2027",
   "verified": "1 Jan 2027",
@@ -411,7 +421,8 @@
     "Where do I apply?",
     "Only through the Careers section of orientalinsurance.org.in."
    ]
-  ]
+  ],
+  "apply_type": "direct"
  },
  {
   "slug": "mppsc-state-service-pre-2027-397-posts",
@@ -428,7 +439,7 @@
    "state",
    "fresher"
   ],
-  "apply": "https://mppsc.mp.gov.in/",
+  "apply": "https://mponline.gov.in/",
   "source": "MPPSC advertisements 15/2026 and 16/2026 dated 24 Dec 2026",
   "last_date": "8 Jan 2027 (late fee till 12 Jan)",
   "verified": "1 Jan 2027",
@@ -449,7 +460,8 @@
     "Where do I apply?",
     "Through mppsc.mp.gov.in / MP Online portal only."
    ]
-  ]
+  ],
+  "apply_type": "portal"
  },
  {
   "slug": "up-police-sub-inspector-1668-posts-2026",
@@ -466,7 +478,7 @@
    "state",
    "fresher"
   ],
-  "apply": "https://uppbpb.gov.in/",
+  "apply": "https://uppbpb.gov.in/Home/Notice",
   "source": "UPPRPB notice PRPB-B (SI Cadre)-25/2026 dated 4 Dec 2026",
   "last_date": "4 Jan 2027",
   "verified": "1 Jan 2027",
@@ -487,7 +499,8 @@
     "Where do I apply?",
     "Only on uppbpb.gov.in, through the application link in the notice."
    ]
-  ]
+  ],
+  "apply_type": "portal"
  },
  {
   "slug": "indian-navy-ssc-officer-jan-2028-270-posts",
@@ -503,7 +516,7 @@
    "graduate",
    "fresher"
   ],
-  "apply": "https://www.joinindiannavy.gov.in/",
+  "apply": "https://www.joinindiannavy.gov.in/en/account/login",
   "source": "Indian Navy SSC January 2028 (ST 28) notification, December 2026",
   "last_date": "4 Feb 2027",
   "verified": "1 Jan 2027",
@@ -524,7 +537,8 @@
     "When does the course start?",
     "January 2028 at Indian Naval Academy, Ezhimala."
    ]
-  ]
+  ],
+  "apply_type": "direct"
  },
  {
   "slug": "accenture-fresher-jobs-official-careers",
@@ -545,7 +559,7 @@
    "2025-batch",
    "2026-batch"
   ],
-  "apply": "https://www.accenture.com/in-en/careers",
+  "apply": "https://www.accenture.com/in-en/careers/jobsearch",
   "source": "Accenture official careers portal",
   "last_date": "",
   "verified": "1 Jan 2027",
@@ -565,7 +579,8 @@
     "What is the last date?",
     "Every opening has its own last date. Please check the latest opening on the official site before applying."
    ]
-  ]
+  ],
+  "apply_type": "portal"
  },
  {
   "slug": "cognizant-genc-fresher-jobs-official-careers",
@@ -586,7 +601,7 @@
    "2025-batch",
    "2026-batch"
   ],
-  "apply": "https://careers.cognizant.com/india-en",
+  "apply": "https://careers.cognizant.com/india-en/jobs/",
   "source": "Cognizant official careers portal",
   "last_date": "",
   "verified": "1 Jan 2027",
@@ -606,7 +621,8 @@
     "What is the last date?",
     "Every opening has its own last date. Please check the latest opening on the official site before applying."
    ]
-  ]
+  ],
+  "apply_type": "portal"
  },
  {
   "slug": "capgemini-fresher-jobs-official-careers",
@@ -626,7 +642,7 @@
    "2025-batch",
    "2026-batch"
   ],
-  "apply": "https://careers.capgemini.com/",
+  "apply": "https://careers.capgemini.com/jobs",
   "source": "Capgemini official careers portal",
   "last_date": "",
   "verified": "1 Jan 2027",
@@ -646,7 +662,8 @@
     "What is the last date?",
     "Every opening has its own last date. Please check the latest opening on the official site before applying."
    ]
-  ]
+  ],
+  "apply_type": "portal"
  },
  {
   "slug": "microsoft-jobs-hyderabad-official-careers",
@@ -683,10 +700,11 @@
     "What is the last date?",
     "Every opening has its own last date. Please check the latest opening on the official site before applying."
    ]
-  ]
+  ],
+  "apply_type": "portal"
  },
  {
-  "apply": "https://career.infosys.com/",
+  "apply": "https://career.infosys.com/joblist",
   "batch": "2024 / 2025 / 2026",
   "company": "Infosys",
   "eligibility": [
@@ -723,10 +741,11 @@
    "2025-batch"
   ],
   "type": "private",
-  "verified": "31 Dec 2026"
+  "verified": "31 Dec 2026",
+  "apply_type": "portal"
  },
  {
-  "apply": "https://www.tcs.com/careers",
+  "apply": "https://www.tcs.com/careers/india",
   "batch": "2024 / 2025 / 2026",
   "company": "TCS",
   "eligibility": [
@@ -758,10 +777,11 @@
    "2025-batch"
   ],
   "type": "private",
-  "verified": "31 Dec 2026"
+  "verified": "31 Dec 2026",
+  "apply_type": "portal"
  },
  {
-  "apply": "https://www.amazon.jobs/en/locations/india",
+  "apply": "https://www.amazon.jobs/en/search?country=IND&loc_query=India",
   "batch": "All",
   "company": "Amazon India",
   "eligibility": [
@@ -793,7 +813,8 @@
    "2025-batch"
   ],
   "type": "private",
-  "verified": "31 Dec 2026"
+  "verified": "31 Dec 2026",
+  "apply_type": "portal"
  },
  {
   "slug": "sbi-bank-jobs-official-careers",
@@ -828,7 +849,8 @@
     "What is the last date?",
     "Every opening has its own last date. Please check the latest opening on the official site before applying."
    ]
-  ]
+  ],
+  "apply_type": "portal"
  },
  {
   "slug": "rbi-bank-jobs-official-notifications",
@@ -863,7 +885,8 @@
     "What is the last date?",
     "Every opening has its own last date. Please check the latest opening on the official site before applying."
    ]
-  ]
+  ],
+  "apply_type": "portal"
  },
  {
   "slug": "india-post-gds-jobs-official-portal",
@@ -898,7 +921,8 @@
     "What is the last date?",
     "Every opening has its own last date. Please check the latest opening on the official site before applying."
    ]
-  ]
+  ],
+  "apply_type": "direct"
  },
  {
   "slug": "isro-govt-jobs-official-notifications",
@@ -935,7 +959,8 @@
     "What is the last date?",
     "Every opening has its own last date. Please check the latest opening on the official site before applying."
    ]
-  ]
+  ],
+  "apply_type": "portal"
  },
  {
   "slug": "lic-govt-jobs-official-careers",
@@ -951,7 +976,7 @@
    "12th-pass",
    "bank"
   ],
-  "apply": "https://licindia.in/",
+  "apply": "https://licindia.in/careers",
   "source": "LIC official website",
   "last_date": "",
   "verified": "1 Jan 2027",
@@ -971,7 +996,8 @@
     "What is the last date?",
     "Every opening has its own last date. Please check the latest opening on the official site before applying."
    ]
-  ]
+  ],
+  "apply_type": "portal"
  },
  {
   "slug": "upsssc-up-govt-jobs-official-notifications",
@@ -1008,10 +1034,11 @@
     "What is the last date?",
     "Every opening has its own last date. Please check the latest opening on the official site before applying."
    ]
-  ]
+  ],
+  "apply_type": "portal"
  },
  {
-  "apply": "https://ssc.gov.in/",
+  "apply": "https://ssc.gov.in/login",
   "batch": "—",
   "company": "SSC",
   "eligibility": [
@@ -1044,7 +1071,8 @@
    "graduate"
   ],
   "type": "govt",
-  "verified": "31 Dec 2026"
+  "verified": "31 Dec 2026",
+  "apply_type": "direct"
  },
  {
   "apply": "https://www.ibps.in/",
@@ -1075,10 +1103,11 @@
    "bank"
   ],
   "type": "govt",
-  "verified": "31 Dec 2026"
+  "verified": "31 Dec 2026",
+  "apply_type": "portal"
  },
  {
-  "apply": "https://www.rrbcdg.gov.in/",
+  "apply": "https://www.rrbapply.gov.in/",
   "batch": "—",
   "company": "RRB Railway",
   "eligibility": [
@@ -1107,10 +1136,11 @@
    "diploma"
   ],
   "type": "govt",
-  "verified": "31 Dec 2026"
+  "verified": "31 Dec 2026",
+  "apply_type": "direct"
  },
  {
-  "apply": "https://upsc.gov.in/",
+  "apply": "https://upsconline.nic.in/",
   "batch": "—",
   "company": "UPSC",
   "eligibility": [
@@ -1137,10 +1167,11 @@
    "graduate"
   ],
   "type": "govt",
-  "verified": "31 Dec 2026"
+  "verified": "31 Dec 2026",
+  "apply_type": "direct"
  },
  {
-  "apply": "https://www.ncs.gov.in/",
+  "apply": "https://www.ncs.gov.in/job-seeker",
   "batch": "All",
   "company": "NCS Portal",
   "eligibility": [
@@ -1169,7 +1200,8 @@
    "hyderabad"
   ],
   "type": "govt",
-  "verified": "31 Dec 2026"
+  "verified": "31 Dec 2026",
+  "apply_type": "portal"
  },
  {
   "apply": "https://www.tspsc.gov.in/",
@@ -1209,7 +1241,8 @@
    "graduate"
   ],
   "type": "govt",
-  "verified": "31 Dec 2026"
+  "verified": "31 Dec 2026",
+  "apply_type": "portal"
  },
  {
   "apply": "https://psc.ap.gov.in/",
@@ -1249,7 +1282,8 @@
    "graduate"
   ],
   "type": "govt",
-  "verified": "31 Dec 2026"
+  "verified": "31 Dec 2026",
+  "apply_type": "portal"
  },
  {
   "apply": "https://uppsc.up.nic.in/",
@@ -1289,7 +1323,8 @@
    "graduate"
   ],
   "type": "govt",
-  "verified": "31 Dec 2026"
+  "verified": "31 Dec 2026",
+  "apply_type": "portal"
  },
  {
   "apply": "https://www.bpsc.bih.nic.in/",
@@ -1329,10 +1364,11 @@
    "graduate"
   ],
   "type": "govt",
-  "verified": "31 Dec 2026"
+  "verified": "31 Dec 2026",
+  "apply_type": "portal"
  },
  {
-  "apply": "https://mppsc.mp.gov.in/",
+  "apply": "https://mponline.gov.in/",
   "batch": "—",
   "company": "MPPSC Madhya Pradesh",
   "eligibility": [
@@ -1369,7 +1405,8 @@
    "graduate"
   ],
   "type": "govt",
-  "verified": "31 Dec 2026"
+  "verified": "31 Dec 2026",
+  "apply_type": "portal"
  },
  {
   "apply": "https://rpsc.rajasthan.gov.in/",
@@ -1409,6 +1446,7 @@
    "graduate"
   ],
   "type": "govt",
-  "verified": "31 Dec 2026"
+  "verified": "31 Dec 2026",
+  "apply_type": "portal"
  }
 ]
