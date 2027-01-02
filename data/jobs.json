@@ -1,5 +1,848 @@
 [
  {
+  "slug": "up-police-constable-2954-posts-2026",
+  "company": "UP Police (UPPRPB)",
+  "role": "Constable Civil Police & SSF — 2,954 Posts, Apply Online",
+  "location": "Uttar Pradesh",
+  "qualification": "12th Pass",
+  "batch": "",
+  "experience": "Fresher",
+  "type": "govt",
+  "tags": [
+   "12th-pass",
+   "up",
+   "state",
+   "fresher"
+  ],
+  "apply": "https://uppbpb.gov.in/",
+  "source": "Official notification PRPB-B (Constable Cadre)-18/2026 checked 2 Jan 2027. Direct form opens after One Time Registration (OTR) on the board portal — no direct form link without OTR.",
+  "last_date": "10 Jan 2027",
+  "verified": "2 Jan 2027",
+  "eligibility": [
+   "12th pass from a recognised board",
+   "Age: male 18-22, female 18-25 (General/EWS) as on 1 July 2026; relaxation as per rules",
+   "One Time Registration (OTR) on uppbpb.gov.in is compulsory first"
+  ],
+  "not_for": [
+   "SSF posts (894) are for male candidates only"
+  ],
+  "faq": [
+   [
+    "How many posts are there?",
+    "2,954 in total: 2,060 Constable Civil Police and 894 Constable Special Security Force, as per the official breakup."
+   ],
+   [
+    "What is the last date?",
+    "10 January 2027 for form and fee. Complete your OTR first, then fill the form."
+   ]
+  ],
+  "apply_type": "portal"
+ },
+ {
+  "slug": "mp-anganwadi-worker-helper-3125-posts-2026",
+  "company": "MP Women & Child Development",
+  "role": "Anganwadi Worker & Helper — 3,125 Posts, Apply Online",
+  "location": "Madhya Pradesh (55 districts)",
+  "qualification": "12th Pass (women only)",
+  "batch": "",
+  "experience": "Fresher",
+  "type": "govt",
+  "tags": [
+   "12th-pass",
+   "mp",
+   "state",
+   "fresher"
+  ],
+  "apply": "https://chayan.mponline.gov.in/",
+  "source": "Official notice SAP-2/2026/6230 (Phase-2) checked 2 Jan 2027. Apply on the MP Selection Portal; select your district/centre there.",
+  "last_date": "11 Jan 2027",
+  "verified": "2 Jan 2027",
+  "eligibility": [
+   "12th pass, women candidates only",
+   "Age 18-35 years",
+   "You must live in the same village or urban ward where the vacancy is"
+  ],
+  "not_for": [
+   "Male candidates cannot apply",
+   "Candidates from outside the vacancy village/ward"
+  ],
+  "faq": [
+   [
+    "Is this a permanent government job?",
+    "No. Anganwadi Worker and Helper are temporary, honorarium-based voluntary service posts, not regular government jobs. Please apply only if this is clear to you."
+   ],
+   [
+    "How many posts?",
+    "3,125 total: 868 Worker and 2,257 Helper posts across 55 districts."
+   ]
+  ],
+  "apply_type": "portal"
+ },
+ {
+  "slug": "cgssb-constable-group-4-5659-posts-2026",
+  "company": "Chhattisgarh Staff Selection Board",
+  "role": "Constable & Group-4 Posts — 5,659 Posts, Apply Online",
+  "location": "Chhattisgarh",
+  "qualification": "12th Pass",
+  "batch": "",
+  "experience": "Fresher",
+  "type": "govt",
+  "tags": [
+   "12th-pass",
+   "state",
+   "fresher"
+  ],
+  "apply": "https://cgssb.cgstate.gov.in/",
+  "source": "CGSSB Group-4 (Exam Code G40027) notification checked 2 Jan 2027. Select the post on the official CGSSB portal to open the form.",
+  "last_date": "18 Jan 2027, 5:00 PM",
+  "verified": "2 Jan 2027",
+  "eligibility": [
+   "12th pass by the last date",
+   "Age 18-28 years for police posts, 18-30 for Excise/Jail/Sepoy (as on 1 Jan 2026)",
+   "District Police posts need Chhattisgarh local residency"
+  ],
+  "not_for": [
+   "Candidates who do not meet the physical standards in the notification"
+  ],
+  "faq": [
+   [
+    "How many posts?",
+    "5,659 total, including 4,000 District Police Constable (GD) and 1,417 Armed Force Constable posts."
+   ],
+   [
+    "When is the exam?",
+    "The written exam is scheduled on 4 April 2027 as per the notification."
+   ]
+  ],
+  "apply_type": "portal"
+ },
+ {
+  "slug": "indian-navy-btech-cadet-entry-july-2027-60-posts",
+  "company": "Indian Navy",
+  "role": "10+2 (B.Tech) Cadet Entry July 2027 — 60 Tentative Posts",
+  "location": "Indian Naval Academy, Ezhimala (training)",
+  "qualification": "10+2 with PCM 70% + JEE (Main) 2026",
+  "batch": "",
+  "experience": "Fresher",
+  "type": "govt",
+  "tags": [
+   "12th-pass",
+   "fresher"
+  ],
+  "apply": "https://www.joinindiannavy.gov.in/",
+  "source": "Official Indian Navy notification checked 2 Jan 2027. Register on joinindiannavy.gov.in to open the application form.",
+  "last_date": "11 Jan 2027",
+  "verified": "2 Jan 2027",
+  "eligibility": [
+   "10+2 with minimum 70% in Physics, Chemistry and Maths, and 50% in English",
+   "Must have appeared in JEE (Main) 2026; shortlisting is by JEE rank",
+   "Born between 2 Jan 2008 and 1 July 2010, unmarried"
+  ],
+  "not_for": [
+   "Candidates who did not appear in JEE (Main) 2026"
+  ],
+  "faq": [
+   [
+    "Is this a direct job?",
+    "No. This is a 4-year B.Tech course at the Indian Naval Academy leading to Permanent Commission as an officer."
+   ],
+   [
+    "How many vacancies?",
+    "60 tentative vacancies (30 Mechanical + 30 Electronics & Communication). The Navy may change this number."
+   ]
+  ],
+  "apply_type": "portal"
+ },
+ {
+  "slug": "hssc-group-c-advt-01-2027-2331-posts",
+  "company": "HSSC Haryana",
+  "role": "Group C CET Phase-II Advt 01/2027 — 2,331 Posts",
+  "location": "Haryana",
+  "qualification": "CET Group-C qualified + post-wise qualification",
+  "batch": "",
+  "experience": "Fresher / as per post",
+  "type": "govt",
+  "tags": [
+   "state",
+   "graduate",
+   "12th-pass"
+  ],
+  "apply": "https://adv012027.hryssc.com",
+  "source": "HSSC Advt. No. 01/2027 dated 1 Jan 2027, checked 2 Jan 2027. This is the direct advertisement portal; form opens 11 Jan 2027.",
+  "last_date": "23 Jan 2027, 11:59 PM (apply from 11 Jan)",
+  "verified": "2 Jan 2027",
+  "eligibility": [
+   "Only CET Group-C (Advt 01/2025) qualified candidates can apply",
+   "Post-wise 10th/12th/ITI/diploma/degree as per Appendix-A",
+   "Age generally 18-42 years, no application fee"
+  ],
+  "not_for": [
+   "Candidates who are not CET Group-C qualified"
+  ],
+  "faq": [
+   [
+    "Can everyone apply?",
+    "No. Only candidates who qualified CET Group-C under Advt 01/2025 can apply for these posts."
+   ],
+   [
+    "How many posts in Advt 01/2027?",
+    "2,331 posts in 47 categories under this advertisement. Bigger numbers you may see are totals of several HSSC advertisements together."
+   ]
+  ],
+  "apply_type": "direct"
+ },
+ {
+  "slug": "haryana-police-sub-inspector-374-posts-2027",
+  "company": "HSSC Haryana Police",
+  "role": "Sub-Inspector (Male) — 374 Posts, Apply Online",
+  "location": "Haryana",
+  "qualification": "Graduate + CET Group-C qualified",
+  "batch": "",
+  "experience": "Fresher",
+  "type": "govt",
+  "tags": [
+   "state",
+   "graduate"
+  ],
+  "apply": "https://adv092027.hryssc.com",
+  "source": "HSSC Advt. No. 09/2027 dated 1 Jan 2027, checked 2 Jan 2027. Direct advertisement portal; form opens 11 Jan 2027.",
+  "last_date": "25 Jan 2027, 11:59 PM (apply from 11 Jan)",
+  "verified": "2 Jan 2027",
+  "eligibility": [
+   "Graduate in any discipline",
+   "Hindi/Sanskrit up to matric or higher",
+   "CET Group-C qualified, age 21-27 years as on 1 Jan 2027"
+  ],
+  "not_for": [
+   "Female candidates (this advertisement is for male SI only)",
+   "Candidates who are not CET Group-C qualified"
+  ],
+  "faq": [
+   [
+    "How many posts?",
+    "374 Sub-Inspector (Male) posts: 353 regular cadre and 21 GRP cadre."
+   ],
+   [
+    "Is there a fee?",
+    "No application fee for this advertisement."
+   ]
+  ],
+  "apply_type": "direct"
+ },
+ {
+  "slug": "iaf-agniveervayu-intake-01-2028",
+  "company": "Indian Air Force",
+  "role": "Agniveervayu Intake 01/2028 — Apply Online",
+  "location": "PAN India",
+  "qualification": "12th Pass with 50% + English 50%",
+  "batch": "",
+  "experience": "Fresher",
+  "type": "govt",
+  "tags": [
+   "12th-pass",
+   "fresher"
+  ],
+  "apply": "https://iafrecruitment.edcil.co.in",
+  "source": "Official IAF Agniveervayu Intake 01/2028 notification released 1 Jan 2027, checked 2 Jan 2027. Register on the official IAF recruitment portal from 12 Jan.",
+  "last_date": "1 Feb 2027, 11:00 PM (apply from 12 Jan, 11 AM)",
+  "verified": "2 Jan 2027",
+  "eligibility": [
+   "10+2 with 50% aggregate and 50% in English (stream conditions in notification)",
+   "Born between 1 Jan 2006 and 1 July 2010, unmarried",
+   "Maximum age 22 years at enrolment"
+  ],
+  "not_for": [
+   "Married candidates"
+  ],
+  "faq": [
+   [
+    "How many vacancies?",
+    "The notification does not publish a fixed vacancy number, so we do not guess one. Apply on eligibility, not on rumoured numbers."
+   ],
+   [
+    "Is this a permanent job?",
+    "Agniveervayu is a 4-year engagement under the Agnipath Scheme, as per the notification. Please read the terms fully before applying."
+   ]
+  ],
+  "apply_type": "portal"
+ },
+ {
+  "slug": "dsssb-advt-07-2026-1994-posts",
+  "company": "DSSSB Delhi",
+  "role": "Various Posts Advt 07/2026 — 1,994 Tentative Posts",
+  "location": "Delhi",
+  "qualification": "Post-code wise (Nursing, Teaching, Librarian etc.)",
+  "batch": "",
+  "experience": "As per post",
+  "type": "govt",
+  "tags": [
+   "state",
+   "graduate"
+  ],
+  "apply": "https://dsssbonline.nic.in",
+  "source": "Official DSSSB Advertisement 07/2026 PDF checked 2 Jan 2027. Apply on dsssbonline.nic.in from 7 Jan; separate application for each post code.",
+  "last_date": "5 Feb 2027, 11:59 PM (apply from 7 Jan, 12 noon)",
+  "verified": "2 Jan 2027",
+  "eligibility": [
+   "Qualification is different for every post code — read your post code in the official PDF",
+   "Largest post: Nursing Officer, 1,355 tentative posts",
+   "Minimum age 18 years; maximum varies by post"
+  ],
+  "not_for": [
+   "Candidates applying without checking their post-code qualification"
+  ],
+  "faq": [
+   [
+    "How many posts?",
+    "1,994 tentative vacancies across 25 post codes, including 1,355 Nursing Officer posts."
+   ],
+   [
+    "Can I apply for two posts?",
+    "Yes, but you must submit a separate application for each post code."
+   ]
+  ],
+  "apply_type": "portal"
+ },
+ {
+  "slug": "ukpsc-ro-aro-74-posts-2026",
+  "company": "UKPSC Uttarakhand",
+  "role": "Review Officer / Assistant Review Officer — 74 Posts",
+  "location": "Uttarakhand",
+  "qualification": "Graduate + Hindi computer typing",
+  "batch": "",
+  "experience": "Fresher",
+  "type": "govt",
+  "tags": [
+   "state",
+   "graduate"
+  ],
+  "apply": "https://pscuk.net.in",
+  "source": "UKPSC Advt A-1/E-3/DR(RO/ARO)/2026 dated 31 Dec 2026, checked 2 Jan 2027. Open the RO/ARO Examination-2026 application on the official portal.",
+  "last_date": "20 Jan 2027, 11:59 PM",
+  "verified": "2 Jan 2027",
+  "eligibility": [
+   "Bachelor's degree from a recognised university",
+   "Hindi computer typing at 4,000 key depressions per hour is compulsory",
+   "Age 21-42 years as on 1 July 2026; Uttarakhand schooling conditions apply (see notification)"
+  ],
+  "not_for": [
+   "Candidates who cannot do Hindi computer typing at the required speed"
+  ],
+  "faq": [
+   [
+    "How many posts?",
+    "74 posts: Review Officer in Secretariat and Revenue Council, and Assistant Review Officer in UKPSC."
+   ],
+   [
+    "Are all posts permanent?",
+    "Review Officer posts are permanent; Assistant Review Officer posts are temporary, likely to continue, as per the advertisement."
+   ]
+  ],
+  "apply_type": "portal"
+ },
+ {
+  "slug": "assam-rifles-technical-tradesman-354-posts-2026",
+  "company": "Assam Rifles",
+  "role": "Technical & Tradesman Rally — 354 Posts, Apply Online",
+  "location": "PAN India (rally as per notification)",
+  "qualification": "10th/12th + ITI/Diploma in trade",
+  "batch": "",
+  "experience": "Fresher / as per trade",
+  "type": "govt",
+  "tags": [
+   "10th-pass",
+   "iti",
+   "fresher"
+  ],
+  "apply": "https://www.assamrifles.gov.in/onlineapp/Default.aspx",
+  "source": "DGAR Assam Rifles rally notification, extended till 18 Jan 2027, checked 2 Jan 2027. This link opens the official online application.",
+  "last_date": "18 Jan 2027 (extended)",
+  "verified": "2 Jan 2027",
+  "eligibility": [
+   "Male candidates; trade-wise 10th/12th plus ITI/diploma in the relevant trade",
+   "Age 18-23 years for most trades as on 1 July 2026",
+   "Some trades need degree/diploma plus experience — check your trade"
+  ],
+  "not_for": [
+   "Female candidates for this rally",
+   "Candidates without the trade qualification"
+  ],
+  "faq": [
+   [
+    "How many posts?",
+    "354 Group-C posts across 17 trades: Warrant Officer, Havildar and Rifleman."
+   ],
+   [
+    "Why was the date extended?",
+    "Applications were reopened and extended till 18 January 2027. The revised rally date will be announced on the official website."
+   ]
+  ],
+  "apply_type": "direct"
+ },
+ {
+  "slug": "hprca-assistant-craft-instructor-105-posts-2026",
+  "company": "HPRCA Himachal Pradesh",
+  "role": "Assistant Craft Instructor — 105 Posts, Apply Online",
+  "location": "Himachal Pradesh",
+  "qualification": "Degree/Diploma/NTC in trade + NCIC",
+  "batch": "",
+  "experience": "1-3 years as per route",
+  "type": "govt",
+  "tags": [
+   "state",
+   "iti",
+   "diploma"
+  ],
+  "apply": "https://hprca.hp.gov.in/",
+  "source": "HPRCA Advt. No. 21/2026 dated 23 Dec 2026, checked 2 Jan 2027. Select the post code on the official HPRCA portal to apply.",
+  "last_date": "23 Jan 2027, 11:59 PM",
+  "verified": "2 Jan 2027",
+  "eligibility": [
+   "Relevant degree/diploma/NTC-NAC in the trade with experience as per route",
+   "NCIC certificate under DGT is compulsory in every route",
+   "Age 21-45 years as on 1 Jan 2026"
+  ],
+  "not_for": [
+   "Candidates without the compulsory NCIC certificate"
+  ],
+  "faq": [
+   [
+    "Is this a regular job?",
+    "No. This is a temporary engagement, year to year up to 5 years maximum, on Rs 20,000 per month fixed honorarium, with no regularisation claim."
+   ],
+   [
+    "How many trades?",
+    "105 posts across 23 ITI trades, post codes 26085 to 26107."
+   ]
+  ],
+  "apply_type": "portal"
+ },
+ {
+  "slug": "ncs-young-professional-140-posts-2026",
+  "company": "DGE, Ministry of Labour & Employment",
+  "role": "Young Professional (NCS) — 140 Tentative Posts",
+  "location": "34 States/UTs",
+  "qualification": "Postgraduate or 4-year Bachelor's + 1 year experience",
+  "batch": "",
+  "experience": "Minimum 1 year",
+  "type": "govt",
+  "tags": [
+   "graduate"
+  ],
+  "apply": "https://ncs.gov.in/yp-registration",
+  "source": "DGE Young Professional notification checked 2 Jan 2027. This link opens the official NCS Young Professional registration page.",
+  "last_date": "25 Jan 2027",
+  "verified": "2 Jan 2027",
+  "eligibility": [
+   "Postgraduate degree or bachelor's degree of 4 years or more",
+   "Minimum 50% in 10th, 12th and graduation",
+   "At least 1 year relevant work experience; local language of chosen State/UT required",
+   "Age 22-35 years"
+  ],
+  "not_for": [
+   "Candidates applying for more than one State/UT"
+  ],
+  "faq": [
+   [
+    "Is this a permanent government job?",
+    "No. It is a contractual, project-based engagement: 3 years initially, extendable up to 5 years, with no regularisation right."
+   ],
+   [
+    "What is the pay?",
+    "Rs 60,000 per month consolidated plus Rs 2,000 conveyance, as per the notification."
+   ]
+  ],
+  "apply_type": "direct"
+ },
+ {
+  "slug": "mdl-apprentice-200-seats-2026-27",
+  "company": "Mazagon Dock Shipbuilders (MDL)",
+  "role": "Apprentice Batch 2026-27 — 200 Seats, Apply Online",
+  "location": "Mumbai",
+  "qualification": "Engineering Degree/Diploma or General Graduate",
+  "batch": "",
+  "experience": "Fresher (passed on/after 1 Apr 2022)",
+  "type": "govt",
+  "tags": [
+   "graduate",
+   "btech",
+   "diploma",
+   "fresher"
+  ],
+  "apply": "https://mazagondock.in/app/mdlapprentice/login.aspx",
+  "source": "MDL Advt. MDLATS/02/2026 dated 16 Dec 2026, checked 2 Jan 2027. This link opens the official MDL apprentice portal login.",
+  "last_date": "6 Jan 2027",
+  "verified": "2 Jan 2027",
+  "eligibility": [
+   "Engineering Graduate 110, General Stream Graduate 60, Engineering Diploma 30 seats",
+   "Passed on or after 1 April 2022; NATS 2.0 registration compulsory",
+   "Age 18-27 years as on 1 March 2027"
+  ],
+  "not_for": [
+   "Already-trained apprentices",
+   "Candidates with 1 year or more post-qualification work experience"
+  ],
+  "faq": [
+   [
+    "Is this a permanent job?",
+    "No. This is one-year apprenticeship training with stipend. MDL has no duty to employ you after training."
+   ],
+   [
+    "What is the stipend?",
+    "Rs 12,300 per month for graduates and Rs 10,900 per month for diploma holders, as per the advertisement."
+   ]
+  ],
+  "apply_type": "direct"
+ },
+ {
+  "slug": "indian-coast-guard-assistant-commandant-170-posts-2028",
+  "company": "Indian Coast Guard",
+  "role": "Assistant Commandant CGCAT-2028 — 170 Tentative Posts",
+  "location": "PAN India",
+  "qualification": "Graduate (GD) / Engineering Degree (Technical)",
+  "batch": "",
+  "experience": "Fresher",
+  "type": "govt",
+  "tags": [
+   "graduate",
+   "btech"
+  ],
+  "apply": "https://joinindiancoastguard.cdac.in/cgcat/careerOpportunity/assistantCommandant/gd",
+  "source": "Official Coast Guard recruitment portal checked 2 Jan 2027; live portal shows applications till 3 Jan 2027. This link opens the official Assistant Commandant page.",
+  "last_date": "3 Jan 2027",
+  "verified": "2 Jan 2027",
+  "eligibility": [
+   "General Duty: degree with Maths and Physics up to Class 12",
+   "Technical: engineering degree in a listed discipline",
+   "Age 21-25 years as on 1 July 2027"
+  ],
+  "not_for": [
+   "Candidates outside the age limit in the notification"
+  ],
+  "faq": [
+   [
+    "How many posts?",
+    "170 tentative Group-A officer posts: 119 Permanent Appointment and 51 Short Service Appointment."
+   ],
+   [
+    "What is the last date?",
+    "The live official portal shows 3 January 2027. Apply today itself; do not wait."
+   ]
+  ],
+  "apply_type": "direct"
+ },
+ {
+  "slug": "apsc-assistant-accounts-officer-apgcl-12-posts-2026",
+  "company": "APSC Assam (APGCL)",
+  "role": "Assistant Accounts Officer — 12 Posts, Apply Online",
+  "location": "Assam",
+  "qualification": "B.Com 55% or B.A/B.Sc Maths/Stats 55% + Computer Diploma",
+  "batch": "",
+  "experience": "Fresher",
+  "type": "govt",
+  "tags": [
+   "state",
+   "graduate"
+  ],
+  "apply": "https://apscrecruitment.in/",
+  "source": "APSC Advt. No. 14/2026 dated 18 Dec 2026, checked 2 Jan 2027. Apply on the official APSC recruitment portal.",
+  "last_date": "20 Jan 2027 (fee till 22 Jan)",
+  "verified": "2 Jan 2027",
+  "eligibility": [
+   "B.Com with 55%, or B.A/B.Sc with Maths/Statistics at 55% (50% for SC/ST)",
+   "Computer application diploma of at least 3 months",
+   "Permanent residents of Assam only; age 21-38 as on 1 Jan 2026"
+  ],
+  "not_for": [
+   "Candidates who are not permanent residents of Assam"
+  ],
+  "faq": [
+   [
+    "How many posts?",
+    "12 Assistant Accounts Officer posts in Assam Power Generation Corporation Limited."
+   ],
+   [
+    "Can I edit after submission?",
+    "No editing is allowed after final submission, and only one application per candidate is accepted. Fill carefully."
+   ]
+  ],
+  "apply_type": "portal"
+ },
+ {
+  "slug": "icar-iior-young-professional-walkin-hyderabad-12-jan-2027",
+  "company": "ICAR-IIOR Hyderabad",
+  "role": "Walk-in Young Professional-I — Hyderabad, 12 Jan 2027",
+  "location": "Rajendranagar, Hyderabad",
+  "qualification": "B.Sc Agriculture / Basic Sciences",
+  "batch": "",
+  "experience": "Fresher / as per notification",
+  "type": "govt",
+  "tags": [
+   "walkin",
+   "walkin-hyderabad",
+   "hyderabad",
+   "graduate"
+  ],
+  "apply": "https://iior.res.in",
+  "source": "ICAR-IIOR Advt. 2(1)/2026-27-Estt. dated 1 Jan 2027, checked 2 Jan 2027. This is a direct walk-in; no online form. Confirm on the official institute website before travelling.",
+  "last_date": "Walk-in: 12 Jan 2027, report by 9:30 AM",
+  "verified": "2 Jan 2027",
+  "eligibility": [
+   "B.Sc in Agriculture or Basic Sciences; M.Sc Plant Pathology desirable",
+   "Age 21-45 years as on 12 Jan 2027",
+   "Report by 9:30 AM with original certificates; no entry after 10:30 AM"
+  ],
+  "not_for": [
+   "Candidates reaching after 10:30 AM will not be entertained"
+  ],
+  "faq": [
+   [
+    "Where is the walk-in?",
+    "ICAR-Indian Institute of Oilseeds Research, Rajendranagar, Hyderabad-500030, on 12 January 2027. Report by 9:30 AM."
+   ],
+   [
+    "Is this permanent?",
+    "No. It is a contractual Young Professional-I post, initially 1 year, extendable up to 3 years, at Rs 30,000 per month consolidated."
+   ]
+  ],
+  "apply_type": "walkin"
+ },
+ {
+  "slug": "sutherland-walkin-hyderabad-5-6-jan-2027",
+  "company": "Sutherland",
+  "role": "Walk-in Customer Support Non-Voice — Hyderabad, 5-6 Jan 2027",
+  "location": "Manikonda, Hyderabad",
+  "qualification": "Graduation not required (good English needed)",
+  "batch": "",
+  "experience": "Fresher to 1 year",
+  "type": "private",
+  "tags": [
+   "walkin",
+   "walkin-hyderabad",
+   "hyderabad",
+   "fresher"
+  ],
+  "apply": "https://www.naukri.com/job-listings-mega-drive-fresher-non-voice-sutherland-hyderabad-0-to-1-years-291226018884",
+  "source": "Naukri listing checked 2 Jan 2027: Sutherland Global Services, Divya Sree Building, 7th Floor, Manikonda, Hyderabad. Apply on the listing first, then attend.",
+  "last_date": "Walk-in: 5-6 Jan 2027, 11:00 AM",
+  "verified": "2 Jan 2027",
+  "eligibility": [
+   "Fresher to 1 year experience",
+   "Good English communication",
+   "Write 'Mahima - Campus' on your resume as per the listing"
+  ],
+  "not_for": [
+   "Candidates who cannot attend in person in Hyderabad"
+  ],
+  "faq": [
+   [
+    "Where and when?",
+    "Sutherland, Divya Sree Building, 7th Floor, Manikonda, Hyderabad, on 5 and 6 January 2027 at 11 AM. Confirm before travelling."
+   ],
+   [
+    "Do I pay anything?",
+    "No. Sutherland states it never requests payment for job opportunities."
+   ]
+  ],
+  "apply_type": "walkin"
+ },
+ {
+  "slug": "dmart-billing-walkin-hyderabad-2-5-jan-2027",
+  "company": "D Mart",
+  "role": "Walk-in Billing / Cashier — Gachibowli Hyderabad, 2-5 Jan 2027",
+  "location": "Gachibowli, Hyderabad",
+  "qualification": "10th Pass",
+  "batch": "",
+  "experience": "Freshers",
+  "type": "private",
+  "tags": [
+   "walkin",
+   "walkin-hyderabad",
+   "hyderabad",
+   "10th-pass",
+   "fresher"
+  ],
+  "apply": "https://apna.co/job/hyderabad/billing-772727816",
+  "source": "Apna listing checked 2 Jan 2027: D Mart Gachibowli, Hyderabad. Apply on the listing and call HR to confirm the exact store before travelling.",
+  "last_date": "Walk-in: 2-5 Jan 2027, 11 AM-3 PM",
+  "verified": "2 Jan 2027",
+  "eligibility": [
+   "10th pass, age 18-25 years",
+   "Freshers can apply",
+   "Bring Aadhaar xerox, 10th memo xerox, PAN xerox and resume"
+  ],
+  "not_for": [
+   "Candidates who cannot work in Gachibowli, Hyderabad"
+  ],
+  "faq": [
+   [
+    "Where exactly?",
+    "The listing says Gachibowli, Hyderabad but does not print the exact store address. Apply on the listing and call HR to confirm before travelling."
+   ],
+   [
+    "What documents?",
+    "Aadhaar xerox, 10th memo xerox, PAN xerox and your resume."
+   ]
+  ],
+  "apply_type": "walkin"
+ },
+ {
+  "slug": "neuland-laboratories-walkin-bangalore-9-10-jan-2027",
+  "company": "Neuland Laboratories",
+  "role": "Walk-in API Production — Bangalore Interview, 9-10 Jan 2027",
+  "location": "Interview: Jigani, Bangalore; Work: Bonthapally, Hyderabad",
+  "qualification": "B.Sc / M.Sc Chemistry, B.Tech Chemical",
+  "batch": "",
+  "experience": "Fresher to 7 years (Production)",
+  "type": "private",
+  "tags": [
+   "walkin",
+   "walkin-bangalore",
+   "graduate",
+   "fresher"
+  ],
+  "apply": "https://www.jobavailables.com/2026/12/neuland-laboratories-walk-in-interview.html",
+  "source": "Walk-in listing checked 2 Jan 2027: Hotel V INN, Jigani, Anekal Taluk, Bangalore. Work location is Bonthapally, Hyderabad. Confirm before travelling.",
+  "last_date": "Walk-in: 9-10 Jan 2027, 10 AM-4 PM",
+  "verified": "2 Jan 2027",
+  "eligibility": [
+   "B.Sc Chemistry, M.Sc Chemistry or B.Tech Chemical for Production",
+   "Freshers can attend for Production; other departments need more experience",
+   "Carry updated CV and documents"
+  ],
+  "not_for": [
+   "Candidates not willing to work in Hyderabad after selection"
+  ],
+  "faq": [
+   [
+    "Where is the job location?",
+    "Interview is in Bangalore, but the work location stated is Neuland Laboratories Unit-1, Bonthapally, Hyderabad. Please note this clearly."
+   ],
+   [
+    "Can chemistry freshers attend?",
+    "Yes, Production is open from fresher level for B.Sc/M.Sc Chemistry. Confirm eligibility before travelling."
+   ]
+  ],
+  "apply_type": "walkin"
+ },
+ {
+  "slug": "alorica-walkin-bangalore-jan-2027",
+  "company": "Alorica",
+  "role": "Walk-in Customer Success Associate — Bangalore, till 31 Jan 2027",
+  "location": "Kengeri, Bengaluru",
+  "qualification": "12th Pass or above",
+  "batch": "",
+  "experience": "Fresher",
+  "type": "private",
+  "tags": [
+   "walkin",
+   "walkin-bangalore",
+   "12th-pass",
+   "fresher"
+  ],
+  "apply": "https://job4freshers.co.in/alorica-walk-in-drive-bengaluru-voice/",
+  "source": "Walk-in listing checked 2 Jan 2027: Alorica, Floor 8, Block F, Sattva Global Village Tech Park, Pattanagere, off Mysore Road, Bengaluru 560059. Confirm running days before travelling.",
+  "last_date": "Walk-in: till 31 Jan 2027, 10 AM-2 PM",
+  "verified": "2 Jan 2027",
+  "eligibility": [
+   "12th pass or above",
+   "Freshers can attend",
+   "Carry updated resume and government ID proof"
+  ],
+  "not_for": [
+   "Candidates who cannot work from the Kengeri, Bengaluru office"
+  ],
+  "faq": [
+   [
+    "Where and when?",
+    "Alorica, Sattva Global Village Tech Park, Kengeri, Bengaluru, walk-in 10 AM to 2 PM till 31 January 2027. Confirm the day before travelling."
+   ],
+   [
+    "Do I pay anything?",
+    "No. Never pay anyone for a walk-in interview."
+   ]
+  ],
+  "apply_type": "walkin"
+ },
+ {
+  "slug": "optum-walkin-bangalore-6-jan-2027",
+  "company": "Optum Global Solutions",
+  "role": "Walk-in Associate Enrollment Representative — Bangalore, 6 Jan 2027",
+  "location": "JP Nagar, Bengaluru",
+  "qualification": "Any Graduate",
+  "batch": "",
+  "experience": "Fresher",
+  "type": "private",
+  "tags": [
+   "walkin",
+   "walkin-bangalore",
+   "graduate",
+   "fresher"
+  ],
+  "apply": "https://www.onexjob.com/walkins/job/8168",
+  "source": "Walk-in listing checked 2 Jan 2027: Optum Global Solutions, 4th Floor, Kalyani Magnum, Block 1, Wing A, JP Nagar 4th Phase, Bengaluru 560076. Confirm before travelling.",
+  "last_date": "Walk-in: 6 Jan 2027, 11:30 AM-1:00 PM",
+  "verified": "2 Jan 2027",
+  "eligibility": [
+   "Graduate in any discipline, freshers can attend",
+   "Typing speed around 30 WPM as per role listings",
+   "Be ready for night shift and work from office"
+  ],
+  "not_for": [
+   "Candidates not comfortable with night shifts"
+  ],
+  "faq": [
+   [
+    "Where and when?",
+    "Optum, Kalyani Magnum, JP Nagar 4th Phase, Bengaluru, on 6 January 2027 between 11:30 AM and 1 PM. This is a short window, reach early."
+   ],
+   [
+    "Who can attend?",
+    "Graduates and freshers. Carry your resume, photos and Aadhaar card."
+   ]
+  ],
+  "apply_type": "walkin"
+ },
+ {
+  "slug": "r1-rcm-walkin-gurgaon-4-jan-2027",
+  "company": "R1 RCM",
+  "role": "Walk-in AR Follow Up Freshers — Gurugram, 4 Jan 2027",
+  "location": "Sector 48, Gurugram",
+  "qualification": "Any Graduate (2023 or later pass-out for fresher track)",
+  "batch": "",
+  "experience": "Fresher / 0-2 years",
+  "type": "private",
+  "tags": [
+   "walkin",
+   "walkin-gurgaon",
+   "graduate",
+   "fresher"
+  ],
+  "apply": "http://gurugramjobs.in/job/27417397/walk-in-mega-walkin-drive-for-freshers-5-days-working-4-january",
+  "source": "Walk-in listing checked 2 Jan 2027: Tower 1, 2nd Floor, Candor Tech Space, Sector 48, Tikri, Gurugram. Confirm before travelling.",
+  "last_date": "Walk-in: 4 Jan 2027, 12:30-4:00 PM",
+  "verified": "2 Jan 2027",
+  "eligibility": [
+   "Graduate; fresher track for 2023 or later pass-outs",
+   "Write the contact person name given in the listing on your resume",
+   "Carry updated resume, photos and Aadhaar card"
+  ],
+  "not_for": [
+   "B.Tech/BE/LLB graduates for the fresher track, as per the listing"
+  ],
+  "faq": [
+   [
+    "Where and when?",
+    "R1 RCM, Tower 1, 2nd Floor, Candor Tech Space, Sector 48, Gurugram, on 4 January 2027 from 12:30 PM to 4 PM."
+   ],
+   [
+    "Is it work from home?",
+    "No. The listing says work from office, 5 days working, no virtual interview."
+   ]
+  ],
+  "apply_type": "walkin"
+ },
+ {
   "slug": "hetero-walkin-hyderabad-2-jan-2027",
   "company": "Hetero",
   "role": "Walk-in Drive QA & EHS — Hyderabad, 2 Jan 2027",
